@@ -2,6 +2,21 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/MyDock/releases) page. MyDock updates itself, so you don't need to download them by hand.
 
+## 1.0.6 — 2026-11-29
+
+- **New: Mouse pointer.** Switch pointer skins in one click, animated (.ani) ones too, with three MyDock originals included. *Find pointer packs* opens a site and MyDock offers to put a pack on as soon as it's downloaded. Packs that come both animated and static start animated and can be switched on their card. Themes can carry the pointer too.
+  新功能「鼠标指针」：一键换指针皮肤，动态的（.ani）也行，自带三套 MyDock 原创指针。点「去找指针包」打开网站，下载好了 MyDock 马上问你要不要换上。同时有动态和静态的指针包先用动态的，卡片上随时能切换。分享主题时也能带上指针。
+- **Boxes:** search by name. Right-click a file for *Open file location*, *Move to folder*, *Copy*, *Rename*, *Properties* and *Delete*. Drop a file on a folder to move it in. Double-clicking out of habit no longer opens and closes. Boxes in the Dock pick up new desktop files even with desktop boxes turned off.
+  收纳格：可以搜索文件。右键文件有「打开所在的文件夹、移动到文件夹、复制、重命名、属性、删除」。把文件拖到文件夹上就移进去。习惯双击也不会一开一关。放进 Dock 的收纳格，就算关了桌面收纳格，桌面新加的文件也会马上出现。
+- **Sharing themes:** pick which parts to take (Dock, widgets, wallpaper, skins, pointer). On a different screen size the layout scales to fit and widgets no longer land on each other. The preview hides your song cover and Dock programs. Before importing, your current look is saved as *Before importing a theme*, Wallpaper Engine's wallpaper included. A PC without Wallpaper Engine is offered *Get Wallpaper Engine*.
+  分享主题：可以勾选要哪些部分（Dock、组件、壁纸、皮肤、指针）。屏幕大小不同时整个布局按比例缩放，组件不会叠在一起。预览图不会露出你在听的歌和 Dock 里的程序。导入前会自动存一个「导入主题前」，连 Wallpaper Engine 的壁纸也记下。对方没装 Wallpaper Engine 时会有「去装 Wallpaper Engine」。
+- **Smoother:** opening Settings no longer freezes the Dock, widgets and wallpaper for a moment. Dock icons bounce the moment you click. About a third less CPU while music plays. No see-through flash when minimising from the Dock, and no double flash when opening a program. Picking a wallpaper in Wallpaper Engine now makes MyDock's video wallpaper step aside.
+  更顺：打开设置时 Dock、组件和壁纸不会再卡一下。点 Dock 图标马上就跳。放歌时 CPU 少约三分之一。从 Dock 收起程序不会闪一下透明，打开程序也不会闪两次。在 Wallpaper Engine 里换壁纸，MyDock 的视频壁纸会自己让开。
+- **Tidier settings:** a two-step welcome on first start; layout templates, backups and theme sharing together on one *Saves* page; built-in skins moved into *Widgets*.
+  设置更整齐：第一次打开有两步引导；布局模板、自动备份和分享主题合进「存档」一页；内置皮肤搬进「内置组件」。
+- **Fixes:** a brief hitch every few minutes while music played; video wallpapers can switch to the other player if the picture stops or jumps back.
+  修复：放歌时电脑每隔几分钟会卡一下；视频壁纸画面偶尔顿一下或往回跳时，可以换一种播放方式。
+
 ## 1.0.5 — 2026-11-29
 
 - **Fix:** on some PCs MyDock could close by itself soon after starting or a couple of seconds after closing Settings.
