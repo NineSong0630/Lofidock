@@ -2,6 +2,11 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/MyDock/releases) page. MyDock updates itself, so you don't need to download them by hand.
 
+## 1.0.5 — 2026-11-29
+
+- **Fix:** on some PCs MyDock could close by itself soon after starting or a couple of seconds after closing Settings.
+  修复：部分电脑上 MyDock 打开不久或关掉设置后一两秒会闪退。
+
 ## 1.0.4 — 2026-11-28
 
 - **Share your desktop theme.** Pack your look, layout and wallpaper into one file for a friend. Positions fit any screen size; Wallpaper Engine workshop wallpapers go as a link and are put on by themselves once Steam has them; Rainmeter skins are packed when their licence allows. Your apps, playlists, keys, city and notes stay out, and the preview hides them too.
