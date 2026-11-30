@@ -18,6 +18,12 @@ All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/rele
   Lofidock 自己的图标也在 Dock 上了，点它就打开设置；不想要的话右键移除就行。
 - **Fix:** the playlist list now closes when you click anywhere on the music card.
   修复：歌单列表点音乐卡片上任何地方都能收起来了。
+- **Fix:** the music card shows what's playing again on PCs with Windows Smart App Control on (it said nothing was playing, and the background player popped up after half a minute).
+  修复：开着 Windows「智能应用控制」的电脑上，音乐卡片又能显示正在放的歌了（之前一直显示「没有在播放」，后台播放器半分钟后还会自己跳出来）。
+- **Fix:** a crash when opening a folder full of shortcuts from the Dock.
+  修复：从 Dock 打开装满快捷方式的文件夹时，有时会闪退。
+- **Fix:** double-clicking into a folder with only a few files no longer closes the folder popup; big folders open more smoothly too.
+  修复：文件夹弹窗里双击进入文件很少的文件夹，弹窗不会再自己关掉；打开大文件夹也更顺了。
 
 ## 1.0.7 — 2026-11-30
 
