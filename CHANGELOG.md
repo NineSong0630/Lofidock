@@ -2,6 +2,19 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/MyDock/releases) page. MyDock updates itself, so you don't need to download them by hand.
 
+## 1.0.7 — 2026-11-30
+
+- **Sharing themes, redone as cards:** a live picture of what your friend gets, click a card to leave a part out. The picture shows your Rainmeter skins too. Importing uses the same cards, each saying what happens to it, and a theme a chat app renamed to .zip imports as is. The unused Mouse X row is gone from *Pointer*.
+  分享主题改成卡片：上面是朋友会看到的样子，点卡片拿掉哪部分。预览图也有 Rainmeter 皮肤了。导入主题也是同样的卡片，每张写着导入后会怎样；聊天软件把文件改成 .zip 也能直接导入。「鼠标指针」页拿掉了用不上的 Mouse X 一栏。
+- **Falls back by itself:** if a YouTube or Windows update breaks background music, *Only move the music* or the video wallpaper, MyDock switches to the plain way and says so in one line in Settings.
+  自己会退回：YouTube 或 Windows 更新后，后台放歌、只换音乐的音响、视频壁纸万一失灵，会自己退回普通做法，设置里也会写一行说明。
+- **Lighter:** background music no longer decodes HD video nobody sees; the video wallpaper lets go of its still picture once playing. MyDock also notes any hitch over 0.1 s in its log, so lag can be traced.
+  更省：后台放歌不再解码用不到的高清画面；视频壁纸开播后放掉垫底的截图。MyDock 也会把超过 0.1 秒的卡顿记进日志，以后说卡能查到原因。
+- **Cleaner uninstall:** desktop icons, the pointer and speaker settings are put back first, so nothing is left hidden or odd.
+  卸载更干净：卸载前先把桌面图标、鼠标指针、音响设置还原，不会留下藏起来的图标或怪指针。
+- **Fixes:** the music card sometimes showed the next song's cover after skipping back; dialogs opened from Settings no longer float over other programs.
+  修复：切到下一首再切回来，音乐卡片有时显示的是别首歌的封面；从设置打开的小窗口不会再压在别的程序上面。
+
 ## 1.0.6 — 2026-11-29
 
 - **New: Mouse pointer.** Switch pointer skins in one click, animated (.ani) ones too, with three MyDock originals included. *Find pointer packs* opens a site and MyDock offers to put a pack on as soon as it's downloaded. Packs that come both animated and static start animated and can be switched on their card. Themes can carry the pointer too.
