@@ -1,6 +1,6 @@
 <div align="center">
 
-# Lofidock
+# LofiDock
 
 <sub>原名 MyDock</sub>
 
@@ -8,7 +8,7 @@
 
 [English](../README.md) · 简体中文
 
-<img src="images/demo.gif" alt="Lofidock 桌面效果：鼠标经过图标放大，组件和 Dock 跟着壁纸换颜色" width="100%">
+<img src="images/demo.gif" alt="LofiDock 桌面效果：鼠标经过图标放大，组件和 Dock 跟着壁纸换颜色" width="100%">
 
 </div>
 
@@ -33,16 +33,16 @@
 ## 下载安装
 
 1. 打开 **[Releases](https://github.com/NineSong0630/Lofidock/releases/latest)**，下载 `Lofidock-Setup-x.x.x.exe`。
-2. 双击安装，选你要的语言（简体中文或 English），Lofidock 也会用同样的语言。之后可以在 **设置 → 常规 → 语言** 改。
+2. 双击安装，选你要的语言（简体中文或 English），LofiDock 也会用同样的语言。之后可以在 **设置 → 常规 → 语言** 改。
 3. 如果出现 **「Windows 已保护你的电脑」**，点 **更多信息 → 仍要运行**。
    这是因为新软件还没有付费的数字签名，不是病毒提示。
-4. 装好后 Lofidock 会自己打开，以后开机自动启动（可在 **设置 → 常规** 关掉）。
+4. 装好后 LofiDock 会自己打开，以后开机自动启动（可在 **设置 → 常规** 关掉）。
 
 **系统要求：** Windows 10 / 11，64 位。
 
 ## 快速上手
 
-1. **打开设置：** 右键 Dock 空白处 → **设置**。Lofidock 已经在运行时，从开始菜单再打开一次也会弹出设置。
+1. **打开设置：** 右键 Dock 空白处 → **设置**。LofiDock 已经在运行时，从开始菜单再打开一次也会弹出设置。
 2. **添加程序：** 把程序、快捷方式、文件或文件夹拖到 Dock 上。左右拖动图标可以排序，拖出 Dock 就是移除。
 3. **换外观：** **设置 → 外观**：主题、图标大小、放大倍数、间距、透明度、圆角。打开「跟壁纸自动配色」会跟着壁纸变色。
 4. **打开小组件：** **设置 → 内置组件**：时钟、日历、天气、系统监控、音乐卡片、便利贴。拖动就能移动，右键有它自己的选项（风格、大小、特效、锁定、总在最前面）。
@@ -83,7 +83,7 @@ Dock 上所有程序的列表：从已安装的程序里挑、选文件，或加
 <p align="center"><img src="images/widgets.png" alt="内置组件" width="80%"></p>
 
 ### 壁纸
-用自己的图片或视频，可以定时轮换，放歌时显示歌曲封面。Wallpaper Engine 里下载的视频直接由 Lofidock 用显卡播放，一样顺，CPU 和内存更省；场景壁纸也会列出来，点一下交给 Wallpaper Engine 播放。壁纸可以分组，不想看的可以隐藏。
+用自己的图片或视频，可以定时轮换，放歌时显示歌曲封面。Wallpaper Engine 里下载的视频直接由 LofiDock 用显卡播放，一样顺，CPU 和内存更省；场景壁纸也会列出来，点一下交给 Wallpaper Engine 播放。壁纸可以分组，不想看的可以隐藏。
 
 ### Rainmeter 皮肤
 内置皮肤一键换颜色，也可以按 3 个步骤安装你自己下载的皮肤。
@@ -98,7 +98,7 @@ Dock 上所有程序的列表：从已安装的程序里挑、选文件，或加
 
 <p align="center"><img src="images/music.png" alt="音乐卡片的几种样式" width="80%"></p>
 
-支持 Spotify、网易云音乐、QQ 音乐、浏览器（YouTube 等），以及所有会出现在 Windows 媒体控制里的 App。右键卡片可以换样式：卡片、黑胶、歌词、宽条、大封面；唱片还能换成透明卡带、唱片封套、CD 或拍立得，颜色随你挑。播放器给的封面太小太糊时，Lofidock 会找一张高清的。
+支持 Spotify、网易云音乐、QQ 音乐、浏览器（YouTube 等），以及所有会出现在 Windows 媒体控制里的 App。右键卡片可以换样式：卡片、黑胶、歌词、宽条、大封面；唱片还能换成透明卡带、唱片封套、CD 或拍立得，颜色随你挑。播放器给的封面太小太糊时，LofiDock 会找一张高清的。
 
 <p align="center"><img src="images/music_tools.png" alt="歌单切换和音量面板" width="70%"></p>
 
@@ -111,24 +111,24 @@ Dock 上所有程序的列表：从已安装的程序里挑、选文件，或加
 
 **YouTube 完整随机（可选）**
 
-YouTube 自带的随机常常只在一小段里转。Lofidock 可以让每首歌都播到一遍，需要一个你自己的免费 YouTube API key：
+YouTube 自带的随机常常只在一小段里转。LofiDock 可以让每首歌都播到一遍，需要一个你自己的免费 YouTube API key：
 
 1. 在卡片右键菜单打开 **完整随机**，会弹出一个小向导。
 2. 点向导里的两个按钮（会打开 Google Cloud），建一个 key，大概一分钟。
-3. 复制 key，Lofidock 会自己从剪贴板读到并检查好，完成。
+3. 复制 key，LofiDock 会自己从剪贴板读到并检查好，完成。
 
 key 只存在你的电脑上，只会发给 Google 的 YouTube API。
 
 **只换音乐的音响**
 
-点音乐卡片上的音量图标，打开 **只换音乐的音响**。之后在那里选的音响只给音乐 App 用，游戏和 Discord 还是走你的耳机。关掉它或退出 Lofidock，就全部恢复原样。
+点音乐卡片上的音量图标，打开 **只换音乐的音响**。之后在那里选的音响只给音乐 App 用，游戏和 Discord 还是走你的耳机。关掉它或退出 LofiDock，就全部恢复原样。
 
 ## 分享桌面主题
 
 **设置 → 存档 → 分享桌面主题**，把你的桌面打包成一个文件发给朋友：
 
 - **会带上**：Dock 和每个组件的外观、颜色，哪些开着哪些关着，以及摆放位置。位置按离屏幕边的距离记，你 4K 屏右上角的组件，到朋友的 1080p 屏上也在右上角。
-- **壁纸**：你自己的图片（或 300 MB 以内的视频）会打包进去；Wallpaper Engine 创意工坊的壁纸附链接，朋友点「去订阅」，Steam 下载好后 Lofidock 自动换上。
+- **壁纸**：你自己的图片（或 300 MB 以内的视频）会打包进去；Wallpaper Engine 创意工坊的壁纸附链接，朋友点「去订阅」，Steam 下载好后 LofiDock 自动换上。
 - **Rainmeter 皮肤**：作者授权允许转发的会打包进去，不允许的给朋友一个找皮肤的链接。
 - **不会带上**：你 Dock 上的程序、歌单、YouTube 密钥、天气城市、便利贴、日历备注和模板。
 
@@ -138,8 +138,8 @@ key 只存在你的电脑上，只会发给 Google 的 YouTube API。
 
 <p align="center"><img src="images/skins.png" alt="Rainmeter 皮肤设置页" width="70%"></p>
 
-- **内置皮肤**：Lofidock 参照几款热门 Rainmeter 皮肤的版式自己重新画的，没有使用原作的任何文件，每一款都标注并链接了原作者（见英文版 README 的 Credits）。
-- **下载的皮肤**：Lofidock 附带一份未修改的 [Rainmeter](https://www.rainmeter.net/)，让你安装自己下载的 `.rmskin`（比如 VisualSkins、DeviantArt）。Lofidock 不附带、不转发任何第三方皮肤，请遵守每位皮肤作者的授权。
+- **内置皮肤**：LofiDock 参照几款热门 Rainmeter 皮肤的版式自己重新画的，没有使用原作的任何文件，每一款都标注并链接了原作者（见英文版 README 的 Credits）。
+- **下载的皮肤**：LofiDock 附带一份未修改的 [Rainmeter](https://www.rainmeter.net/)，让你安装自己下载的 `.rmskin`（比如 VisualSkins、DeviantArt）。LofiDock 不附带、不转发任何第三方皮肤，请遵守每位皮肤作者的授权。
 
 ## 常见问题
 
@@ -152,7 +152,7 @@ key 只存在你的电脑上，只会发给 Google 的 YouTube API。
 <details>
 <summary><b>怎么换语言？</b></summary>
 
-**设置 → 常规 → 语言**。Lofidock 会先问你要不要现在重启；点「现在重启」后会关掉几秒，屏幕上方显示「马上回来」，然后自己用新语言打开。
+**设置 → 常规 → 语言**。LofiDock 会先问你要不要现在重启；点「现在重启」后会关掉几秒，屏幕上方显示「马上回来」，然后自己用新语言打开。
 </details>
 
 <details>
@@ -164,7 +164,7 @@ key 只存在你的电脑上，只会发给 Google 的 YouTube API。
 <details>
 <summary><b>Dock 不见了 / 跑到屏幕外面了</b></summary>
 
-从开始菜单再打开一次 Lofidock 弹出设置，然后 **常规 → Dock 位置 → 回到默认位置**。
+从开始菜单再打开一次 LofiDock 弹出设置，然后 **常规 → Dock 位置 → 回到默认位置**。
 </details>
 
 <details>
@@ -182,13 +182,13 @@ key 只存在你的电脑上，只会发给 Google 的 YouTube API。
 <details>
 <summary><b>换电脑怎么把设置带过去？</b></summary>
 
-外观和排版：**设置 → 存档 → 分享桌面主题 → 导出…**，到新电脑上 **导入…**。想连 Dock 上的程序、歌单、便利贴一起带走：先关掉 Lofidock，把 `%APPDATA%\Lofidock` 文件夹整个复制到新电脑的同一个位置。Lofidock 也会自动备份（**恢复备份…**）。
+外观和排版：**设置 → 存档 → 分享桌面主题 → 导出…**，到新电脑上 **导入…**。想连 Dock 上的程序、歌单、便利贴一起带走：先关掉 LofiDock，把 `%APPDATA%\Lofidock` 文件夹整个复制到新电脑的同一个位置。LofiDock 也会自动备份（**恢复备份…**）。
 </details>
 
 <details>
 <summary><b>怎么卸载？</b></summary>
 
-**Windows 设置 → 应用 → 已安装的应用 → Lofidock → 卸载**。设置文件在 `%APPDATA%\Lofidock`，想彻底删干净就把这个文件夹也删掉。
+**Windows 设置 → 应用 → 已安装的应用 → LofiDock → 卸载**。设置文件在 `%APPDATA%\Lofidock`，想彻底删干净就把这个文件夹也删掉。
 </details>
 
 <details>
@@ -199,7 +199,7 @@ key 只存在你的电脑上，只会发给 Google 的 YouTube API。
 
 ## 隐私
 
-Lofidock 在你的电脑上运行，没有账号、没有广告、不收集使用数据。只有这些情况会联网：
+LofiDock 在你的电脑上运行，没有账号、没有广告、不收集使用数据。只有这些情况会联网：
 
 - **天气**：把你选的城市名或坐标发给 [Open-Meteo](https://open-meteo.com/)。
 - **歌词**：把歌名和歌手发给公开的歌词服务（LRCLIB、网易云音乐、QQ 音乐），找到的歌词缓存在你电脑上。
@@ -209,11 +209,11 @@ Lofidock 在你的电脑上运行，没有账号、没有广告、不收集使�
 
 ## 版权与声明
 
-- 内置皮肤的版式灵感来自 HipHopium（Mond）、ApexXx-SenSei（Irena）、Nasirivand（Inside Dream）、SugMadik（Shadow Clock）的 Rainmeter 皮肤，由 Lofidock 重新绘制。原作者如希望修改署名或移除，请到 [Issues](https://github.com/NineSong0630/Lofidock/issues) 联系，我们会尽快处理。
-- Lofidock 附带未修改的 Rainmeter 4.5.28（GPL-2.0），使用 Qt / PySide6（LGPL-3.0）等开源软件，详见 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)。
-- 天气数据来自 [Open-Meteo.com](https://open-meteo.com/)（CC BY 4.0）。歌词和歌曲信息的版权属于各自的权利人，Lofidock 只显示，不转发。
-- Lofidock 是独立项目，与 Microsoft、Rainmeter、YouTube / Google、Spotify、网易、腾讯及各位皮肤作者没有关联，也没有得到它们的认可或赞助。所有产品名称和商标归各自所有者。
+- 内置皮肤的版式灵感来自 HipHopium（Mond）、ApexXx-SenSei（Irena）、Nasirivand（Inside Dream）、SugMadik（Shadow Clock）的 Rainmeter 皮肤，由 LofiDock 重新绘制。原作者如希望修改署名或移除，请到 [Issues](https://github.com/NineSong0630/Lofidock/issues) 联系，我们会尽快处理。
+- LofiDock 附带未修改的 Rainmeter 4.5.28（GPL-2.0），使用 Qt / PySide6（LGPL-3.0）等开源软件，详见 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)。
+- 天气数据来自 [Open-Meteo.com](https://open-meteo.com/)（CC BY 4.0）。歌词和歌曲信息的版权属于各自的权利人，LofiDock 只显示，不转发。
+- LofiDock 是独立项目，与 Microsoft、Rainmeter、YouTube / Google、Spotify、网易、腾讯及各位皮肤作者没有关联，也没有得到它们的认可或赞助。所有产品名称和商标归各自所有者。
 
 ---
 
-<p align="center">© 2026 NineSong0630 · Lofidock 免费下载使用</p>
+<p align="center">© 2026 NineSong0630 · LofiDock 免费下载使用</p>
