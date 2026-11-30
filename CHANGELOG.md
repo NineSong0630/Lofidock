@@ -1,15 +1,32 @@
 # Changelog
 
-All versions are on the [Releases](https://github.com/NineSong0630/MyDock/releases) page. MyDock updates itself, so you don't need to download them by hand.
+All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. Lofidock updates itself, so you don't need to download them by hand.
+
+## 1.1.0 — 2026-11-30
+
+- **MyDock is now Lofidock.** A new name and a new icon: dusk, a moon and a beat that moves with your music. Versions before 1.1.0 were called MyDock.
+  MyDock 现在叫 Lofidock 了。新名字，新图标：黄昏、月亮，加一点跟着音乐跳动的律动条。1.1.0 之前的版本叫 MyDock。
+- **Everything comes along:** settings, playlists, wallpapers, pointers and Rainmeter skins move over by themselves on the first start; nothing to set up again. If you had it pinned to the taskbar, pin it again from the Start menu.
+  你的一切都原样搬过来：设置、歌单、壁纸、鼠标指针和 Rainmeter 皮肤，第一次打开就自己搬好，什么都不用重新设置。之前固定在任务栏上的话，从开始菜单重新固定一次就好。
+- **Shared themes are .lofidock files now;** old .mydock ones still import.
+  分享主题的文件现在叫 .lofidock，朋友发来的旧 .mydock 照样能导入。
+- **A friend's theme without its wallpaper yet:** skin text turns a colour you can read on your own wallpaper, and the friend's colours come back once their wallpaper downloads. Skins are named by the part really on the desktop, like "Welfare (Clock)". A pointer that only came by name gets a *Find this pointer* button.
+  导入朋友的主题时，壁纸还没跟过来，皮肤上的字会自动换成在你壁纸上看得清的颜色；壁纸下载好了再换回朋友配的颜色。皮肤的名字写的是桌面上真正用到的那一个，比如「Welfare（Clock）」。只带了名字的鼠标指针多了「去找这套指针」按钮。
+- **Skin "Recolour" is easier:** each colour is a small card drawn the way the skin uses it, grouped by the parts on your desktop, and a click changes only that one.
+  皮肤「换颜色」更好懂：每个颜色是一张小卡片，画出它在皮肤上的样子，按桌面上打开的部分分好，点哪个就只换哪个。
+- **Lofidock's own icon is on the Dock:** click it to open Settings, or right-click to remove it.
+  Lofidock 自己的图标也在 Dock 上了，点它就打开设置；不想要的话右键移除就行。
+- **Fix:** the playlist list now closes when you click anywhere on the music card.
+  修复：歌单列表点音乐卡片上任何地方都能收起来了。
 
 ## 1.0.7 — 2026-11-30
 
 - **Sharing themes, redone as cards:** a live picture of what your friend gets, click a card to leave a part out. The picture shows your Rainmeter skins too. Importing uses the same cards, each saying what happens to it, and a theme a chat app renamed to .zip imports as is. The unused Mouse X row is gone from *Pointer*.
   分享主题改成卡片：上面是朋友会看到的样子，点卡片拿掉哪部分。预览图也有 Rainmeter 皮肤了。导入主题也是同样的卡片，每张写着导入后会怎样；聊天软件把文件改成 .zip 也能直接导入。「鼠标指针」页拿掉了用不上的 Mouse X 一栏。
-- **Falls back by itself:** if a YouTube or Windows update breaks background music, *Only move the music* or the video wallpaper, MyDock switches to the plain way and says so in one line in Settings.
+- **Falls back by itself:** if a YouTube or Windows update breaks background music, *Only move the music* or the video wallpaper, Lofidock switches to the plain way and says so in one line in Settings.
   自己会退回：YouTube 或 Windows 更新后，后台放歌、只换音乐的音响、视频壁纸万一失灵，会自己退回普通做法，设置里也会写一行说明。
-- **Lighter:** background music no longer decodes HD video nobody sees; the video wallpaper lets go of its still picture once playing. MyDock also notes any hitch over 0.1 s in its log, so lag can be traced.
-  更省：后台放歌不再解码用不到的高清画面；视频壁纸开播后放掉垫底的截图。MyDock 也会把超过 0.1 秒的卡顿记进日志，以后说卡能查到原因。
+- **Lighter:** background music no longer decodes HD video nobody sees; the video wallpaper lets go of its still picture once playing. Lofidock also notes any hitch over 0.1 s in its log, so lag can be traced.
+  更省：后台放歌不再解码用不到的高清画面；视频壁纸开播后放掉垫底的截图。Lofidock 也会把超过 0.1 秒的卡顿记进日志，以后说卡能查到原因。
 - **Cleaner uninstall:** desktop icons, the pointer and speaker settings are put back first, so nothing is left hidden or odd.
   卸载更干净：卸载前先把桌面图标、鼠标指针、音响设置还原，不会留下藏起来的图标或怪指针。
 - **Fixes:** the music card sometimes showed the next song's cover after skipping back; dialogs opened from Settings no longer float over other programs.
@@ -17,14 +34,14 @@ All versions are on the [Releases](https://github.com/NineSong0630/MyDock/releas
 
 ## 1.0.6 — 2026-11-29
 
-- **New: Mouse pointer.** Switch pointer skins in one click, animated (.ani) ones too, with three MyDock originals included. *Find pointer packs* opens a site and MyDock offers to put a pack on as soon as it's downloaded. Packs that come both animated and static start animated and can be switched on their card. Themes can carry the pointer too.
-  新功能「鼠标指针」：一键换指针皮肤，动态的（.ani）也行，自带三套 MyDock 原创指针。点「去找指针包」打开网站，下载好了 MyDock 马上问你要不要换上。同时有动态和静态的指针包先用动态的，卡片上随时能切换。分享主题时也能带上指针。
+- **New: Mouse pointer.** Switch pointer skins in one click, animated (.ani) ones too, with three Lofidock originals included. *Find pointer packs* opens a site and Lofidock offers to put a pack on as soon as it's downloaded. Packs that come both animated and static start animated and can be switched on their card. Themes can carry the pointer too.
+  新功能「鼠标指针」：一键换指针皮肤，动态的（.ani）也行，自带三套 Lofidock 原创指针。点「去找指针包」打开网站，下载好了 Lofidock 马上问你要不要换上。同时有动态和静态的指针包先用动态的，卡片上随时能切换。分享主题时也能带上指针。
 - **Boxes:** search by name. Right-click a file for *Open file location*, *Move to folder*, *Copy*, *Rename*, *Properties* and *Delete*. Drop a file on a folder to move it in. Double-clicking out of habit no longer opens and closes. Boxes in the Dock pick up new desktop files even with desktop boxes turned off.
   收纳格：可以搜索文件。右键文件有「打开所在的文件夹、移动到文件夹、复制、重命名、属性、删除」。把文件拖到文件夹上就移进去。习惯双击也不会一开一关。放进 Dock 的收纳格，就算关了桌面收纳格，桌面新加的文件也会马上出现。
 - **Sharing themes:** pick which parts to take (Dock, widgets, wallpaper, skins, pointer). On a different screen size the layout scales to fit and widgets no longer land on each other. The preview hides your song cover and Dock programs. Before importing, your current look is saved as *Before importing a theme*, Wallpaper Engine's wallpaper included. A PC without Wallpaper Engine is offered *Get Wallpaper Engine*.
   分享主题：可以勾选要哪些部分（Dock、组件、壁纸、皮肤、指针）。屏幕大小不同时整个布局按比例缩放，组件不会叠在一起。预览图不会露出你在听的歌和 Dock 里的程序。导入前会自动存一个「导入主题前」，连 Wallpaper Engine 的壁纸也记下。对方没装 Wallpaper Engine 时会有「去装 Wallpaper Engine」。
-- **Smoother:** opening Settings no longer freezes the Dock, widgets and wallpaper for a moment. Dock icons bounce the moment you click. About a third less CPU while music plays. No see-through flash when minimising from the Dock, and no double flash when opening a program. Picking a wallpaper in Wallpaper Engine now makes MyDock's video wallpaper step aside.
-  更顺：打开设置时 Dock、组件和壁纸不会再卡一下。点 Dock 图标马上就跳。放歌时 CPU 少约三分之一。从 Dock 收起程序不会闪一下透明，打开程序也不会闪两次。在 Wallpaper Engine 里换壁纸，MyDock 的视频壁纸会自己让开。
+- **Smoother:** opening Settings no longer freezes the Dock, widgets and wallpaper for a moment. Dock icons bounce the moment you click. About a third less CPU while music plays. No see-through flash when minimising from the Dock, and no double flash when opening a program. Picking a wallpaper in Wallpaper Engine now makes Lofidock's video wallpaper step aside.
+  更顺：打开设置时 Dock、组件和壁纸不会再卡一下。点 Dock 图标马上就跳。放歌时 CPU 少约三分之一。从 Dock 收起程序不会闪一下透明，打开程序也不会闪两次。在 Wallpaper Engine 里换壁纸，Lofidock 的视频壁纸会自己让开。
 - **Tidier settings:** a two-step welcome on first start; layout templates, backups and theme sharing together on one *Saves* page; built-in skins moved into *Widgets*.
   设置更整齐：第一次打开有两步引导；布局模板、自动备份和分享主题合进「存档」一页；内置皮肤搬进「内置组件」。
 - **Fixes:** a brief hitch every few minutes while music played; video wallpapers can switch to the other player if the picture stops or jumps back.
@@ -32,8 +49,8 @@ All versions are on the [Releases](https://github.com/NineSong0630/MyDock/releas
 
 ## 1.0.5 — 2026-11-29
 
-- **Fix:** on some PCs MyDock could close by itself soon after starting or a couple of seconds after closing Settings.
-  修复：部分电脑上 MyDock 打开不久或关掉设置后一两秒会闪退。
+- **Fix:** on some PCs Lofidock could close by itself soon after starting or a couple of seconds after closing Settings.
+  修复：部分电脑上 Lofidock 打开不久或关掉设置后一两秒会闪退。
 
 ## 1.0.4 — 2026-11-28
 
@@ -45,19 +62,19 @@ All versions are on the [Releases](https://github.com/NineSong0630/MyDock/releas
   音乐：听别的音乐时点歌单会换过去；在自己的 Chrome 里暂停再播放会接着放，不再跳去开歌单；后台播歌在重启、更新、关机后会接着播，但你改听别的以后就不会。律动条新增「渐变」配色，和彩虹、霓虹、单色并列。
 - **Simpler settings:** common options up front, the rest under *More settings*; help text can be full, short or off. Widgets and boxes resize from all four edges and corners.
   设置更简单：常用的放前面，其余收进「更多设置」；说明文字可以选详细、精简或关闭。组件和收纳格四条边、四个角都能拖着调大小。
-- **Fixes:** applying a layout template no longer clears your YouTube key, playlists or weather city; the music card's volume menu works again; a drawing error in a widget can no longer close MyDock; small white windows no longer flash up at start-up on some PCs; a config damaged by a power cut comes back from the latest backup.
-  修复：套用布局模板不再清掉 YouTube 密钥、歌单和天气城市；音乐卡片的音量菜单恢复正常；组件画图出错不会再让 MyDock 闪退；部分电脑开机时不再闪出小白窗；断电损坏的配置会自动用最近的备份恢复。
+- **Fixes:** applying a layout template no longer clears your YouTube key, playlists or weather city; the music card's volume menu works again; a drawing error in a widget can no longer close Lofidock; small white windows no longer flash up at start-up on some PCs; a config damaged by a power cut comes back from the latest backup.
+  修复：套用布局模板不再清掉 YouTube 密钥、歌单和天气城市；音乐卡片的音量菜单恢复正常；组件画图出错不会再让 Lofidock 闪退；部分电脑开机时不再闪出小白窗；断电损坏的配置会自动用最近的备份恢复。
 
 ## 1.0.3 — 2026-11-27
 
 - **New Wallpaper page.** Pictures or video wallpapers, auto-change on a timer, built-in original wallpapers, and the song's cover as wallpaper while music plays. Wallpapers come in pages and groups, you can hide the ones you don't want, and a small note tells you what you picked.
   新增「壁纸」页：图片 / 视频壁纸、定时自动轮换、内置原创壁纸，放歌时还能把歌曲封面当壁纸。壁纸分页、分组，不想看的可以隐藏，点了会有小提示告诉你换成了哪张。
-- **Wallpaper Engine's videos without Wallpaper Engine.** Videos you downloaded in Wallpaper Engine play straight from MyDock, drawn by the GPU just like Wallpaper Engine does — as smooth (even 4K 120 fps), on every screen, with less CPU and memory. MyDock can close Wallpaper Engine for you (it asks first) so only one app runs.
-  不开 Wallpaper Engine 也能播它下载的视频：MyDock 直接用显卡播放，跟 Wallpaper Engine 一样顺（4K 120 帧也行），每块屏幕都有，CPU 和内存更省。MyDock 可以帮你关掉 Wallpaper Engine（会先问你），只留一个程序在跑。
+- **Wallpaper Engine's videos without Wallpaper Engine.** Videos you downloaded in Wallpaper Engine play straight from Lofidock, drawn by the GPU just like Wallpaper Engine does — as smooth (even 4K 120 fps), on every screen, with less CPU and memory. Lofidock can close Wallpaper Engine for you (it asks first) so only one app runs.
+  不开 Wallpaper Engine 也能播它下载的视频：Lofidock 直接用显卡播放，跟 Wallpaper Engine 一样顺（4K 120 帧也行），每块屏幕都有，CPU 和内存更省。Lofidock 可以帮你关掉 Wallpaper Engine（会先问你），只留一个程序在跑。
 - **Wallpaper Engine scenes** are listed too: click one and Wallpaper Engine plays it.
   Wallpaper Engine 的场景壁纸也会列出来，点一下就交给它播放。
-- **Sharp song covers:** when the cover from the player is small and blurry, MyDock looks up a high-resolution one (title and artist are sent to Apple's iTunes search, once per song, cached locally, at most 50 MB; can be turned off in settings).
-  高清封面：播放器给的封面太小太糊时，MyDock 会找一张高清的（歌名和歌手会发给 Apple 的 iTunes 搜索，每首只查一次，存在本机，最多 50 MB；设置里可以关）。
+- **Sharp song covers:** when the cover from the player is small and blurry, Lofidock looks up a high-resolution one (title and artist are sent to Apple's iTunes search, once per song, cached locally, at most 50 MB; can be turned off in settings).
+  高清封面：播放器给的封面太小太糊时，Lofidock 会找一张高清的（歌名和歌手会发给 Apple 的 iTunes 搜索，每首只查一次，存在本机，最多 50 MB；设置里可以关）。
 - **New music card looks:** clear cassette, record sleeve, CD and polaroid, in any colour; records can be clear or fade to clear. One-click full shuffle starts faster with no white flash.
   音乐卡片新样式：透明卡带、唱片封套、CD、拍立得，颜色随你换，唱片可以透明或渐变透明。一键完整随机开始得更快，切歌不再闪白。
 - **Widget styles under the Minimal set:** pick a style for one widget and it keeps it while the rest stay minimal; click *Minimal* again to bring them all back.
@@ -71,12 +88,12 @@ All versions are on the [Releases](https://github.com/NineSong0630/MyDock/releas
 
 ## 1.0.2 — 2026-11-27
 
-- **Fixed a crash when adding a program** (or picking a file / colour in a Windows dialog). MyDock's crash logger treated harmless errors inside Windows' own dialogs as crashes and, by recording every thread hundreds of times, crashed MyDock itself.
-  修复添加程序（或在 Windows 对话框里选文件 / 选颜色）时 MyDock 闪退：崩溃记录器把 Windows 对话框内部无害的错误当成崩溃，反复记录所有线程，结果自己把 MyDock 弄崩了。
+- **Fixed a crash when adding a program** (or picking a file / colour in a Windows dialog). Lofidock's crash logger treated harmless errors inside Windows' own dialogs as crashes and, by recording every thread hundreds of times, crashed Lofidock itself.
+  修复添加程序（或在 Windows 对话框里选文件 / 选颜色）时 Lofidock 闪退：崩溃记录器把 Windows 对话框内部无害的错误当成崩溃，反复记录所有线程，结果自己把 Lofidock 弄崩了。
 - **YouTube background play works:** the player now runs as its own browser process, so it can start playing on its own while hidden, and it shows no window and no taskbar icon. Right-click the music card → *Show player window* to sign in once if you like.
   YouTube 后台播放能用了：播放器改用独立的浏览器进程，藏起来也能自己开始播放，完全看不到窗口，也没有任务栏图标。想登录的话，在音乐卡片上右键 →「显示播放器窗口」登录一次即可。
-- **What's new notice:** after every update, MyDock shows what changed — including any versions you skipped.
-  更新公告：以后每次更新后，MyDock 会弹出这次改了什么；跳过的版本也会一起列出来。
+- **What's new notice:** after every update, Lofidock shows what changed — including any versions you skipped.
+  更新公告：以后每次更新后，Lofidock 会弹出这次改了什么；跳过的版本也会一起列出来。
 - **Starts faster:** the Dock shows first and everything else loads right after; the app is about 45 MB smaller (unused parts of Qt left out). Installer 47 → 33 MB.
   启动更快：先显示 Dock，其他部分随后加载；去掉用不到的 Qt 组件，程序小了约 45 MB。安装包从 47 MB 降到 33 MB。
 - crash.log no longer grows forever.
@@ -98,8 +115,8 @@ All versions are on the [Releases](https://github.com/NineSong0630/MyDock/releas
   布局模板现在也能切换 Wallpaper Engine 的视频和网页壁纸。
 - **Less memory:** window snapshots for the minimise animation used to pile up all day; now only a few are kept.
   更省内存：最小化动画用的窗口截图以前会越存越多，现在最多只留几张。
-- All dialogs now use MyDock's dark style (no more white Windows boxes), and a double click can't open the same dialog twice.
-  所有弹窗统一成 MyDock 的深色样式，连点两下也不会叠出两个。
+- All dialogs now use Lofidock's dark style (no more white Windows boxes), and a double click can't open the same dialog twice.
+  所有弹窗统一成 Lofidock 的深色样式，连点两下也不会叠出两个。
 - Settings pages line up after resizing or maximising the window; icons on Windows 10; fewer old backups kept; small fixes.
   设置窗口放大或最大化后每页都对齐；Windows 10 图标显示修正；旧备份自动精简；其他小修正。
 
@@ -119,7 +136,7 @@ First official release. 第一个正式版本。
   上一首 / 下一首在浏览器里看单个 YouTube 视频时也能用（上一首 = 回到开头，下一首 = YouTube 自动播放的下一个）。
 - Clearer, step-by-step guide for the YouTube key.
   YouTube 密钥的设置向导改成一步一步、写清楚每个按钮。
-- Changing the language asks first, then MyDock restarts by itself and shows "back in a moment".
+- Changing the language asks first, then Lofidock restarts by itself and shows "back in a moment".
   换语言会先问你，然后自动重启，屏幕上方显示「马上回来」。
 - **Beat bar shape:** number of bars (up to 160), length and thickness; turn it across, upright on the left / right edge, upside down or to any angle (Shift + scroll on it).
   律动条形状：可以调条数（最多 160）、长度、粗细；横放、竖着贴左边 / 右边、倒过来，或者斜着放任何角度（在频谱上 Shift + 滚轮）。
@@ -129,5 +146,5 @@ First official release. 第一个正式版本。
   音乐卡片拉大后排版会跟着变（大唱片或大封面在上面，歌名在下面）。
 - Volume ball and music card: switch speakers from a button; play and pause now have different icons.
   音量球和音乐卡片：有按钮可以切换音响；播放和暂停的图标不再一样。
-- The language picked in the installer is used by MyDock; the installer is fully translated.
-  安装时选的语言就是 MyDock 的语言；安装程序也全部翻译好了。
+- The language picked in the installer is used by Lofidock; the installer is fully translated.
+  安装时选的语言就是 Lofidock 的语言；安装程序也全部翻译好了。
