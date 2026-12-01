@@ -2,6 +2,21 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.1.1 — 2026-12-01
+
+- **New Launchpad:** a grid button at the start of the Dock lays out all your apps in the middle of the screen, page by page, with search. Press Ctrl+Alt+Space anywhere to open it; right-click an app there to put it on the Dock or into a box. Windows tools like Character Map stay out of the way (search still finds them).
+  新增启动台：Dock 最前面的九宫格按钮，点一下就在屏幕中间铺开全部程序，可以翻页、打字搜索。在哪里按 Ctrl+Alt+空格 都能打开；右键程序可以直接放进 Dock 或收纳格。字符映射表这类系统工具默认不显示（搜索还能找到）。
+- **Boxes and folders:** drag icons around inside a box to rearrange them; Undo puts a file dropped into the wrong folder straight back; round, cute folder icons; a new icons-only box look; add boxes from right-click the Dock > Add > Boxes; drop a file on a box or folder in the Dock to put it there; a Back strip while dragging inside a Dock popup.
+  收纳格和文件夹：收纳格里的图标可以拖动换位置；拖错文件夹可以「撤销」放回原处；文件夹换成圆润的 Q 版图标；收纳格新外观「只显示图标」；右键 Dock →「添加」→「收纳格」就能放进 Dock；文件拖到 Dock 上的收纳格或文件夹上就放进去；在 Dock 弹出的文件夹里拖东西时左边会出现「返回」。
+- **Music:** album covers are found for many more songs (Chinese, Japanese, Korean and other songs are looked up in their own region's store); compilations and hour-long mixes use the video's own picture instead of one song's cover and lyrics; a Wide card pulled taller shows lyrics; the Line style is redrawn and the beat bar eases down at both ends; the island is turned on.
+  音乐：能找到专辑封面的歌多了很多（华语、日韩和其他地区的歌会去当地的音乐商店找）；合集和一小时的混音直接用视频自己的画面，不再配某一首歌的封面和歌词；「横条」拉高后会显示歌词；「细线」重新画过，律动条两头会慢慢降下来；灵动岛帮你打开了。
+- **Background music** carries on after LofiDock updates or reopens, from the very second it was at, and no longer starts by itself when the PC starts. Full shuffle keeps its place more reliably.
+  后台播放在 LofiDock 更新或重新打开后接着放，从刚才那一秒继续，开机不会再自己响。完整随机记得更牢。
+- **Settings:** More settings scrolls into view when it opens; a tidier Apps page; the Restore backup list is grouped by day instead of one long list. Style suites and the Minimal layout are gone: each widget just picks its own style.
+  设置：「更多设置」展开时会自动滑下去给你看；「程序」页更整齐；「恢复备份」按天分组，不再一长串。去掉了「风格套装」和「极简排版」，每个组件直接选自己的样式。
+- **Fixes:** right-clicking an app on the Dock no longer makes the wallpaper hitch; the island no longer stays on screen when a cover arrives late; emptying the Recycle Bin no longer freezes the desktop, and its Dock icon shows when it's full; a few crashes.
+  修复：右键 Dock 上的程序时壁纸不会再卡一下；封面晚到时灵动岛不会再一直停在屏幕上；清空回收站不会再让桌面卡住，Dock 上的回收站满了会显示出来；几处可能闪退的问题。
+
 ## 1.1.0 — 2026-11-30
 
 - **MyDock is now LofiDock.** A new name and a new icon: dusk, a moon and a beat that moves with your music. Versions before 1.1.0 were called MyDock.
