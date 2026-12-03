@@ -2,6 +2,23 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.1.2 — 2026-12-03
+
+- **New themes: Starry sky, Ocean and Rainy window.** One tap in Settings > Look > Theme; the widgets, Dock, island, volume ball and volume bar change together. One theme at a time, and each remembers your choices.
+  新增主题：星空、海洋、雨窗。在设置 →「外观」→「主题」一键换上，组件、Dock、灵动岛、音量球和音量条一起换；一次开一个，各自记住你的选择。
+- **Starry sky:** the cards' night sky takes your wallpaper's colour, the Dock has a slowly flowing Milky Way and showers of shooting stars, and the music card wears a breathing ring of star dust.
+  星空：卡片的夜空跟着壁纸变色，Dock 上有缓缓流动的银河和一阵阵流星，音乐卡片绕着会呼吸的星尘环。
+- **Ocean:** drawn like a hand-painted sea, with white rippling frames, beat lines with a paper boat riding them, and the island and volume ball as a little pool of moving water.
+  海洋：照着手绘海面画，组件套上白色波纹框，律动条是漂着纸船的波纹线，灵动岛和音量球是一汪会动的水。
+- **Rainy window:** wet glass showing your own wallpaper, drops sliding down, the music dancing in the fog; the volume knob is a wobbly drop of water and the cover plays on a little hand-drawn TV. A sunshine doll hangs from the weather card: grab it and swing it, tug it down and the rain stops for a while everywhere.
+  雨窗：淋湿的玻璃透出你自己的壁纸，水滴慢慢滑落，音乐在雾里跳；音量条是会晃的果冻水滴，封面放进手绘小电视。天气卡片角上挂着晴天娃娃，可以抓着甩；往下拽一下，所有雨窗组件都会停雨一会儿。
+- **Living desktop:** ripples or star dust follow the pointer, and a song change brings a wave, a shooting star or car lights passing the window.
+  桌面互动：鼠标划过桌面有涟漪或星尘，切歌时有水波、流星，或窗外车灯晃过。
+- **Widgets:** a music card pulled taller switches to a stacked layout; wide video covers show whole, with plain borders trimmed off; dragging a widget's left or top edge shows alignment guides too.
+  组件：音乐卡片拉高会换成竖排；视频的宽封面也完整显示，纯色边框会自动裁掉；拖组件的左边框或上边框也有对齐辅助线。
+- **Fixes:** clicking a Dock icon while a game runs brings the game up again; widgets no longer overlap after importing someone else's backup; switching a theme off and back no longer loses its widgets.
+  修复：开着游戏时点 Dock 图标叫不出游戏；导入别人的存档后组件叠在一起；关掉主题再切回来，原来选的组件不见了。
+
 ## 1.1.1 — 2026-12-01
 
 - **New Launchpad:** a grid button at the start of the Dock lays out all your apps in the middle of the screen, page by page, with search. Press Ctrl+Alt+Space anywhere to open it; right-click an app there to put it on the Dock or into a box. Windows tools like Character Map stay out of the way (search still finds them).
