@@ -2,6 +2,25 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.1.3 — 2026-12-04
+
+- **New: device battery.** Wireless mice, keyboards, headsets, controllers, speakers and pens, as a desktop widget, a Dock cell or on the taskbar (icon, battery icon or thin ring; hold to drag it along).
+  新增外设电量：无线鼠标、键盘、耳机、手柄、音箱和触控笔的电量，可以放成桌面组件、Dock 一格，或贴在任务栏上（图标、细框电池、细环三种样子任选，按住能左右拖）。
+- Reads Bluetooth devices, Xbox / PlayStation / Switch controllers and receivers from ASUS ROG, Razer, Corsair, Logitech, SteelSeries, HyperX and more; red below 20%, green while charging, and the last level while a device sleeps.
+  能读蓝牙设备、Xbox / PlayStation / Switch 手柄，以及华硕 ROG、雷蛇、海盗船、罗技、赛睿、HyperX 等牌子的接收器；低于 20% 变红，充电时是绿色，设备睡着时显示上次的电量。
+- **A redesigned Settings window:** every page fits on one screen, preview on the left and settings on the right; each saved layout shows a small picture of its desktop.
+  设置页改版：每一页一屏放下，左边看预览、右边改设置；存档里每个布局都带一张桌面小图。
+- **Sharp covers found more often:** when a cover is tiny (YouTube in a browser), LofiDock looks in QQ Music, NetEase Cloud Music, iTunes and Deezer in turn, matching the song's length too.
+  高清封面更容易找到：封面太小时（比如网页版 YouTube），会依次去 QQ 音乐、网易云音乐、iTunes、Deezer 找清楚的大图，还会对照歌曲时长，不容易找错。
+- The Rainy window island, volume bar and volume ball now use clean frosted glass.
+  雨窗主题的灵动岛、音量条和音量球换成干净的雾玻璃。
+- **Smoother:** no more small hitches when switching windows, changing songs or wallpapers, and less CPU when idle (the Ocean theme too).
+  更顺：切窗口、换歌、换壁纸时不再卡一下，闲着时更省 CPU（海洋主题也是）。
+- **Safer:** turning the wallpaper off puts back exactly what you had (a solid colour, tiled or spanned pictures too); shared themes are size-checked and warn that Rainmeter skins can run programs; installing a pointer set never overwrites another one; uninstalling always removes the start-with-Windows entry.
+  更稳妥：关掉壁纸会原样放回你原来的（纯色、平铺、跨屏都算）；分享来的主题会检查大小，并提醒 Rainmeter 皮肤能运行程序；装鼠标指针不会覆盖别的指针；卸载一定会去掉开机启动。
+- **Fixes:** Shift-dragging a file onto the Dock deleted the original; the Rainy window TV flickering with nothing playing; widgets switched on by a saved layout staying frozen; the background player's "Translate this page?" bar coming back; no more update notices after closing one; a folder dragged to another drive with a file in use was reported as not moved.
+  修复：按住 Shift 把文件拖到 Dock 上，原文件会被删掉；雨窗的小电视没放歌时一直闪；套用存档后打开的组件不会动；后台播放器的「翻译此页」提示又冒出来；关过一次更新提示后不再提示；跨盘拖文件夹时有文件被占用，界面却说没移成。
+
 ## 1.1.2 — 2026-12-03
 
 - **New themes: Starry sky, Ocean and Rainy window.** One tap in Settings > Look > Theme; the widgets, Dock, island, volume ball and volume bar change together. One theme at a time, and each remembers your choices.

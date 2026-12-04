@@ -234,7 +234,7 @@ LofiDock runs on your PC. It has no account, no ads and no analytics. It only go
 
 - **Weather:** the city name or coordinates you chose are sent to [Open-Meteo](https://open-meteo.com/).
 - **Lyrics:** the song title and artist are sent to public lyrics services (LRCLIB, NetEase Cloud Music, QQ Music). Found lyrics are cached on your PC.
-- **Sharp covers:** when a player's cover is small, the song title and artist are sent to Apple's iTunes search, once per song, and the cover is cached on your PC (at most 50 MB). You can turn this off in the music card's settings.
+- **Sharp covers:** when a player's cover is small, the song title and artist are sent to QQ Music, NetEase Cloud Music, Apple iTunes and Deezer in turn (stopping at the first that has it), once per song, and the cover is cached on your PC (at most 50 MB). You can turn this off in the music card's settings.
 - **Full shuffle:** the playlist ID is sent with your own API key to the YouTube Data API.
 - **Updates:** it checks this repository's latest release on GitHub.
 
