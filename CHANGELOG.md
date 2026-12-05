@@ -2,6 +2,29 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.1.4 — 2026-12-05
+
+- Fix: on some graphics cards (an RTX 5080 with a 4K high-refresh screen, for one) the video wallpaper showed a smeared mess and a ghost above the Dock. If you see it, turn on "Use the other video player" in the wallpaper settings
+  修复：有的显卡（比如 RTX 5080 配 4K 高刷屏）上视频壁纸花成一片、Dock 上方有残影。遇到时在壁纸设置里打开「换一种播放方式」。
+- Razer, SteelSeries and HyperX as whole brands: their devices show their battery without LofiDock knowing the model first (the Viper V3 Pro, for one)
+  雷蛇、赛睿、HyperX 整个牌子通吃：不用先认得型号也能读到电量（比如 Viper V3 Pro）。
+- Battery for more brands: Lamzu, ZOWIE, Ninjutso, Cooler Master, DAREU, Cherry, Endgame Gear, Attack Shark, keyboard receivers on Rongyuan / SONiX chips (Ajazz, Akko, MonsGeek, Epomaker, RK and others), FIFINE, ROCCAT and Moondrop headsets, GameSir, Flydigi and Betop controllers
+  外设电量多认得一批牌子：Lamzu、ZOWIE、Ninjutso、酷冷至尊、达尔优、Cherry、Endgame Gear、Attack Shark，Rongyuan、松翰（SONiX）方案的键盘接收器（Ajazz、Akko、MonsGeek、Epomaker、RK 等），FIFINE、ROCCAT、水月雨耳机，盖世小鸡、飞智、北通手柄。
+- Fix: an empty white window popping up along with Settings
+  修复：打开设置时会多冒出一个空白的白色窗口。
+- The Rainy window TV, for a song with no cover (some web players give none), now shows dark glass and a pair of hand-drawn notes nodding to the beat instead of a flat pink screen
+  雨窗的小电视遇到没有封面的歌（比如有的网页播放器），屏幕变成暗玻璃加一对手绘音符，跟着节拍轻轻点头，不再是一片粉色。
+- ASUS ROG as a whole brand: newer ROG wireless mice, keyboards and headsets show their battery without LofiDock knowing the model first
+  华硕 ROG 整个牌子通吃：新出的 ROG 无线鼠标、键盘、耳机不用先认得型号也能读到电量。
+- Lighter: the taskbar battery strip no longer refreshes at full speed over an auto-hide taskbar, and desktop touch fully rests during fullscreen games
+  更省电：任务栏自动隐藏时电量条不再一直高速刷新，玩全屏游戏时桌面互动完全停下。
+- New installs start with Sharp covers off (it sends song names to music sites); turn it on in the music card settings. Existing setups keep their choice
+  新装的 LofiDock 默认不开「高清封面」（它会把歌名发给音乐网站），想用在音乐卡片设置里打开；已经在用的不受影响。
+- Fixes: the song's cover never showing over a video wallpaper (and the video freezing); one of two connected controllers missing; the volume ball still changing the old speakers after switching to headphones in the taskbar; play / pause sometimes lagging for songs in a browser
+  修复：视频壁纸打开「跟着音乐」后封面不出来、视频卡住；同时连两个手柄时少一个；在任务栏换了耳机后音量球还在调原来的音响；网页放歌时播放按钮有时慢半拍。
+- Fixes: a song's cover left as the wallpaper after a crash or power cut mid-song; an imported theme file turning on two themes at once; the background player starting its next batch while another app was playing; the charging bolt showing as a box in the battery card; the English weather line running under the icon; blurry style pictures in Settings
+  修复：放歌时电脑突然关机，歌曲封面会一直留在桌面上；导入的主题文件里开着两个主题；后台播放器在别的程序放歌时自己放下一批；充电闪电在电量卡片里显示成方框；英文天气那行字太长会压到图标；设置页里的样式小图发虚。
+
 ## 1.1.3 — 2026-12-04
 
 - **New: device battery.** Wireless mice, keyboards, headsets, controllers, speakers and pens, as a desktop widget, a Dock cell or on the taskbar (icon, battery icon or thin ring; hold to drag it along).
