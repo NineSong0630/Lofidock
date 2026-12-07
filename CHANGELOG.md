@@ -2,6 +2,33 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.1.5 — 2026-12-07
+
+- Typing in the Launchpad now also finds desktop and box files, sticky notes and settings
+  启动台里打字，除了程序，还能找到桌面和收纳格的文件、便利贴和设置；拼音首字母也行，比如 wx 找微信。
+- New: a saved layout can come on by itself while an app is open or at certain hours, then go back (Settings, Saves)
+  新增自动切换布局：打开某个程序、或到了某个时间，自动换成存好的布局，之后换回来（设置 → 存档）。
+- New focus timer widget: a countdown with an alert when time is up; in the themes a rocket, paper boat or water drop makes the trip (Settings, Widgets)
+  新增专注计时组件：番茄钟倒计时，到点灵动岛提醒；星空、海洋、雨窗主题下是火箭、纸船、水滴在走（设置 → 组件）。
+- New: one alert at the top of the screen when a mouse or headset drops below 20% (Settings, Widgets, Device battery)
+  新增低电量提醒：鼠标、耳机低于 20% 时灵动岛提醒一次（设置 → 组件 → 外设电量）。
+- Over an auto-hide taskbar, the battery strip now rises and sinks with it smoothly instead of in steps
+  任务栏自动隐藏时，电量条跟着任务栏升起、降下更顺，不再一顿一顿的。
+- Fix: a wireless mouse asleep when the taskbar battery was turned on took ten minutes to show; now it shows within a minute of waking
+  修复：打开任务栏电量时无线鼠标正好在睡，要等十分钟才显示；现在醒来后一分钟内就会出来。
+- New installs keep Rainmeter skins in the LofiDock folder in Documents instead of a separate Rainmeter folder in Documents; if you already had Rainmeter, your skins stay where they are
+  新装的 LofiDock 把 Rainmeter 皮肤放在「文档」的「LofiDock」文件夹里，不再在文档里另建一个 Rainmeter 文件夹；本来装过 Rainmeter 的照旧用原来的位置。
+- Settings redesigned: calmer colours, a grouped sidebar, every row lined up; no more cut-off text or crowded tiles
+  设置页换新：颜色更素净，左边导航分组，每一行都对齐；字不再被切，格子不再挤在一起。
+- Fix: after LofiDock closed unexpectedly, hidden desktop icons could stay hidden for good
+  修复：LofiDock 意外关掉后，桌面图标可能一直藏着回不来。
+- Fix: a calendar note was lost by clicking elsewhere (it now saves itself; Esc discards); boxes forgot files on an unplugged drive; applying a saved layout dropped wallpapers added later
+  修复：日历备忘写到一半点了别处就没了（现在自动保存，按 Esc 才不保存）；拔掉 U 盘后收纳格忘记里面的文件；换存档会丢掉后来加的壁纸。
+- After plugging in a screen or changing the resolution, the Dock, widgets, notes and video wallpaper go back to their places
+  插拔屏幕、改分辨率后，Dock、组件、便利贴和视频壁纸会自己回到该在的位置。
+- Animations hidden behind a maximised window now stop to save power; moving big files to another drive no longer freezes; the update prompt waits until a fullscreen game is over
+  窗口最大化挡住桌面时，后面的动画停下来省电；把大文件移到别的盘不再卡住；更新提示不会在全屏游戏时跳出来。
+
 ## 1.1.4 — 2026-12-05
 
 - Fix: on some graphics cards (an RTX 5080 with a 4K high-refresh screen, for one) the video wallpaper showed a smeared mess and a ghost above the Dock. If you see it, turn on "Use the other video player" in the wallpaper settings
