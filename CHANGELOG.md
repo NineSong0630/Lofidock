@@ -38,6 +38,8 @@ All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/rele
   修复：接了几块形状不一样的屏幕时，视频壁纸在大屏幕上被拉宽、看起来花成一片。
 - Fix: the battery on the taskbar sometimes only showed after a click on the taskbar
   修复：任务栏上的外设电量有时要点一下任务栏才出现。
+- Fix: the play button did nothing for a song that had been paused in Chrome for a while
+  修复：Chrome 里的歌停了一段时间后，按播放键没反应。
 
 ## 1.1.5 — 2026-12-07
 
