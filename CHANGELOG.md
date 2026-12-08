@@ -42,6 +42,16 @@ All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/rele
   修复：Chrome 里的歌停了一段时间后，按播放键没反应。
 - Fix: the music bars stood still once the music had a speaker of its own
   修复：「只换音乐的音响」后，律动条不跟着音乐跳。
+- Fix: with a speaker of its own for the music, the volume still changed the headphones
+  修复：「只换音乐的音响」后，音量条调的还是耳机，不是选中的音响。
+- Rainy Window: the old time, written on the fog, is back as a choice (Settings, Look, Theme)
+  雨窗的时间可以选回旧的「雾上写字」（设置 → 外观 → 主题）。
+- Fix: pulling a widget's edge now makes what's inside bigger too
+  修复：拉大组件的边框，里面的字不跟着变大。
+- Fix: in settings, the music bars' style, reflection and ring now always show in the preview
+  修复：设置里调律动条，没开「Dock 上方」看不到样式，选了镜像、圆环也看不到。
+- Two new weather styles: Sky and Sun path (Settings, Widgets, Weather)
+  天气新增两个样式：天空、日弧（设置 → 组件 → 天气）。
 
 ## 1.1.5 — 2026-12-07
 
