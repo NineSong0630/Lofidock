@@ -2,6 +2,33 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.1.6 — 2026-12-08
+
+- All-new settings, in two looks: Desktop, where you click a thing to change it, and Panel, with everything at a glance. Switch any time
+  全新的设置页，两种样子自己挑：「桌面」点哪里调哪里，「面板」全部设置一目了然；功能都一样，随时能换。
+- New volume ball: Moon, fuller as it gets louder (Settings, Volume ball)
+  新增音量球样式「月亮」：音量越大月亮越圆（设置 → 音量球）。
+- Four new calendar styles: Two-tone, Day ring, Tear-off and Big date (Settings, Widgets, Calendar)
+  日历新增四个样式：双栏、日环、撕历、大字（设置 → 组件 → 日历）。
+- Fix: after an update, widgets and skins floated over your game or film until you clicked it
+  修复：更新重启后，组件和皮肤浮在正在玩的游戏、看的影片上面，要点一下才回桌面。
+- Rainy Window: choose clear or foggy glass
+  雨窗的玻璃可以选两种：透、起雾。
+- New: line everything up, one click aligns your widgets (Settings, Widgets); tidier speaker list
+  新增「一键排整齐」：桌面组件一键对齐、间距一样（设置 → 组件）；音响菜单排得更整齐。
+- Rainy Window uses less processor and looks the same; over white windows the volume ball, bar and island turn to dark wet glass
+  雨窗更省处理器，样子不变；浮在白色窗口上的音量球、音量条和灵动岛改成带水滴的黑玻璃。
+- Fix: Change the speaker for music only: music no longer plays in your headphones for a moment between songs, games stay put, and the switch stays on after a restart
+  修复：「只换音乐的音响」切歌时音乐会在耳机响一下、游戏的声音有时也跑到音响、重启后要重新打开。
+- Fix: the taskbar battery now and then made all of LofiDock stutter
+  修复：任务栏电量偶尔让整个 LofiDock 顿一下。
+- Fix: the taskbar battery floating over fullscreen games
+  修复：玩全屏游戏时，任务栏的电量还浮在游戏上面。
+- Steadier Razer battery: a missed reading keeps the last number instead of vanishing, and unknown models are tried every way
+  雷蛇设备的电量更稳：有一次没读到时保留上次的数字，不再忽然消失；型号没见过的会把每种方式都试完。
+- Fix: previews and automatic colours followed a Wallpaper Engine video that couldn't play; previews of its videos are sharper too
+  修复：Wallpaper Engine 放不出视频时，设置预览和自动配色还用那个视频；视频壁纸的预览也更清楚了。
+
 ## 1.1.5 — 2026-12-07
 
 - Typing in the Launchpad now also finds desktop and box files, sticky notes and settings
