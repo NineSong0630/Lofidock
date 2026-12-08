@@ -28,6 +28,14 @@ All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/rele
   雷蛇设备的电量更稳：有一次没读到时保留上次的数字，不再忽然消失；型号没见过的会把每种方式都试完。
 - Fix: previews and automatic colours followed a Wallpaper Engine video that couldn't play; previews of its videos are sharper too
   修复：Wallpaper Engine 放不出视频时，设置预览和自动配色还用那个视频；视频壁纸的预览也更清楚了。
+- Settings, Widgets is now a colourful mosaic: point to switch one on or off, click to fine-tune it
+  设置里的组件页换成大小错落、有颜色的拼格：指上去开关，点进去细调。
+- Changing the theme in settings is animated, and the Desktop look has a frame that sets it apart from your real desktop
+  设置里换主题有了入场动画；「桌面」样子的设置加了边框，不再和桌面混在一起。
+- Fix: cards of older saved layouts showed the wrong wallpaper
+  修复：存档里旧布局的小图显示成别的壁纸。
+- Video wallpapers are drawn a new way, to help with smearing on some graphics cards
+  视频壁纸换了新的显示方式，改善有的显卡上花成一片的问题。
 
 ## 1.1.5 — 2026-12-07
 
