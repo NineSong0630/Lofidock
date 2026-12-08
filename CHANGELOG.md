@@ -36,10 +36,12 @@ All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/rele
   修复：存档里旧布局的小图显示成别的壁纸。
 - Fix: with screens of different shapes, the video wallpaper was stretched into a smear on the big one
   修复：接了几块形状不一样的屏幕时，视频壁纸在大屏幕上被拉宽、看起来花成一片。
-- Fix: the battery on the taskbar sometimes only showed after a click on the taskbar
-  修复：任务栏上的外设电量有时要点一下任务栏才出现。
+- The battery on the taskbar goes with the taskbar: there when it is, gone when it's gone
+  任务栏上的外设电量跟着任务栏：任务栏在就在，任务栏不在就不在。
 - Fix: the play button did nothing for a song that had been paused in Chrome for a while
   修复：Chrome 里的歌停了一段时间后，按播放键没反应。
+- Fix: the music bars stood still once the music had a speaker of its own
+  修复：「只换音乐的音响」后，律动条不跟着音乐跳。
 
 ## 1.1.5 — 2026-12-07
 
