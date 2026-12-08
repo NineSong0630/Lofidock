@@ -34,8 +34,10 @@ All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/rele
   设置里换主题有了入场动画；「桌面」样子的设置加了边框，不再和桌面混在一起。
 - Fix: cards of older saved layouts showed the wrong wallpaper
   修复：存档里旧布局的小图显示成别的壁纸。
-- Video wallpapers are drawn a new way, to help with smearing on some graphics cards
-  视频壁纸换了新的显示方式，改善有的显卡上花成一片的问题。
+- Fix: with screens of different shapes, the video wallpaper was stretched into a smear on the big one
+  修复：接了几块形状不一样的屏幕时，视频壁纸在大屏幕上被拉宽、看起来花成一片。
+- Fix: the battery on the taskbar sometimes only showed after a click on the taskbar
+  修复：任务栏上的外设电量有时要点一下任务栏才出现。
 
 ## 1.1.5 — 2026-12-07
 
