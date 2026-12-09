@@ -2,6 +2,47 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.1.7 — 2026-12-09
+
+- New widget, Desktop lyrics: the line being sung floats on the wallpaper with as many lines around it as you like; four text effects, three colours
+  新组件「桌面歌词」：正在唱的那句直接浮在壁纸上，上下几句小字，显示几句自己选；四种字的效果、三种颜色
+- Lyrics found for more songs: YouTube titles with other artists tacked on, or with song and artist swapped, are read right now
+  找得到更多歌的歌词：YouTube 标题后面带一串别的歌手、歌名和歌手写反的，现在也能认出来
+- More accurate lyrics: the last line no longer stays lit through instrumentals, and a long held note no longer slows the whole line
+  歌词更准：伴奏时不再一直亮着上一句；拖长音的字不会让整句填色变慢
+- The island can stay at the top of the screen: a small pill that opens to music, to-dos, the timer and files, in two layouts (Settings, Widgets, Music card)
+  灵动岛可以一直待在屏幕顶上：平时是一颗小胶囊，点开有音乐、待办、计时和文件，两种排法自己挑（设置 → 组件 → 音乐卡片）
+- New message alert: the island pops up when WeChat, QQ, WhatsApp, Discord or another app on the Dock gets a message
+  灵动岛新消息提醒：Dock 里的微信、QQ、WhatsApp、Discord 等有新消息时弹出来，点一下打开
+- Fix: a stutter when opening the volume ball, and every so often with Change the speaker for music only
+  修复：点音量球打开时卡一下；开着「只换音乐的音响」时每隔一会儿卡一下
+- Fix: saving a 31st layout deleted the oldest one
+  修复：布局存到第 31 个时，最旧的会被删掉
+- Change the volume and the speaker from the island
+  灵动岛上可以调音量、换音响
+- Pointers: tap +12 on a card to see every pointer in the set; LofiDock's own three can be removed and brought back any time
+  鼠标指针：卡片点「+12」能看到一套里的全部指针；LofiDock 原创的三套不想要可以拿掉，随时找回
+- Rainy Window: over other programs the Dock is dark wet glass instead of the wallpaper; its beat bars show over the desktop only, and hide with the Dock
+  雨窗：Dock 在别的程序上面时是深色的湿玻璃，不再透出壁纸；Dock 律动条只在桌面上显示，藏起 Dock 时也一起藏
+- New system monitor styles: Gauge (in place of Rings), Big and Dots (Settings, Widgets, System)
+  系统监控新样式：仪表（换掉圆环）、大字、点阵（设置 → 组件 → 系统监控）
+- Drop files on the Dock's Recycle Bin to throw them away
+  把文件拖到 Dock 的回收站图标上，就能丢进回收站
+- Deleting a box or playlist, and going back to the default look or places, can be undone
+  删除收纳格、歌单，恢复默认外观、默认位置，都可以撤销了
+- Sticky notes resize from every edge; boxes snap into line when dragged
+  便利贴每条边都能拉大拉小；收纳格拖动时会自动对齐
+- Fix: after switching layouts or themes, some settings were lost or wouldn't change
+  修复：换布局、换主题后，有些设置会改不动或被改掉
+- Fix: mouse pointers added in an older version couldn't be put on
+  修复：以前导入的鼠标指针换不上
+- Fix: scrolling a settings page changed the sliders under the pointer
+  修复：在设置里滚动页面时，会不小心改到滑条
+- Fix: cut-off words, mismatched corners and a few stutters
+  修复：几处字被切掉、圆角对不上、打开时卡顿
+- Rainy Window uses less processor and looks the same
+  雨窗更省处理器，样子不变
+
 ## 1.1.6 — 2026-12-08
 
 - All-new settings, in two looks: Desktop, where you click a thing to change it, and Panel, with everything at a glance. Switch any time
