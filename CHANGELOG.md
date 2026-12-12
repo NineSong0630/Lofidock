@@ -2,19 +2,6 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
-## 1.1.8 — 2026-12-12
-
-- Six new looks for Desktop lyrics: Flowing, Poster, Vertical, Neon, Reflection and Stardust; right-click it or go to Settings, Widgets
-  桌面歌词多了六种样式：流动、拼字、竖排、霓虹、倒影、星尘，右键它或在设置 → 组件里换
-- Lyrics show up much faster and for more songs: several libraries are asked at once, Kugou among them
-  歌词出来得快多了，也找得到更多歌：几个歌词库同时问，多了酷狗
-- More accurate lyrics: the version as long as the one playing is picked, more songs are timed word by word, and small drifts in the playback position are corrected at once
-  歌词更准：挑和正在放的那个版本一样长的，更多歌有逐字时间；播放进度差一点点也会马上校正
-- Music without words no longer says no lyrics were found: you get its title and a line of melody moving with the sound
-  没有歌词的音乐不再写「没找到歌词」，换成歌名和一条跟着音乐起伏的旋律线
-- Fix: lyrics and sharper covers from QQ Music were never found
-  修复：QQ 音乐那边的歌词和高清封面一直找不到
-
 ## 1.1.7 — 2026-12-09
 
 - New widget, Desktop lyrics: the line being sung floats on the wallpaper with as many lines around it as you like; four text effects, three colours
