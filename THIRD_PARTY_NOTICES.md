@@ -34,7 +34,7 @@ LofiDock is built with, and ships with, the open-source software listed below. E
 These services are only contacted when you use the related feature (see *Privacy* in the README):
 
 - **Open-Meteo** — weather and city search. Data licensed under CC BY 4.0. https://open-meteo.com/
-- **LRCLIB**, **NetEase Cloud Music**, **QQ Music** — lyrics lookup. Lyrics belong to their rights holders. LofiDock only shows them on your screen.
+- **LRCLIB**, **Kugou**, **NetEase Cloud Music**, **QQ Music** — lyrics lookup. Lyrics belong to their rights holders. LofiDock only shows them on your screen.
 - **YouTube Data API** — optional full shuffle, using the user's own API key, under the YouTube API Services Terms of Service. https://developers.google.com/youtube/terms
 - **GitHub API** — checking for updates.
 
