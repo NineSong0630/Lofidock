@@ -24,6 +24,10 @@ LofiDock is built with, and ships with, the open-source software listed below. E
 | comtypes | MIT | https://github.com/enthought/comtypes |
 | pycaw | MIT | https://github.com/AndreMiras/pycaw |
 | PyWinRT (`winrt-*`) | MIT | https://github.com/pywinrt/pywinrt |
+| whisper.cpp and ggml | MIT | https://github.com/ggml-org/whisper.cpp |
+| pywhispercpp | MIT | https://github.com/absadiki/pywhispercpp |
+| PyAudioWPatch (with PortAudio) | Apache-2.0 (PortAudio: MIT) | https://github.com/s0d3s/PyAudioWPatch |
+| lunar-python | MIT | https://github.com/6tail/lunar-python |
 | PyInstaller bootloader | GPL-2.0 with the bootloader exception | https://github.com/pyinstaller/pyinstaller |
 | Inno Setup (installer) | Inno Setup License | https://jrsoftware.org/isinfo.php |
 
@@ -34,8 +38,9 @@ LofiDock is built with, and ships with, the open-source software listed below. E
 These services are only contacted when you use the related feature (see *Privacy* in the README):
 
 - **Open-Meteo** — weather and city search. Data licensed under CC BY 4.0. https://open-meteo.com/
-- **LRCLIB**, **NetEase Cloud Music**, **QQ Music** — lyrics lookup. Lyrics belong to their rights holders. LofiDock only shows them on your screen.
+- **LRCLIB**, **Kugou**, **NetEase Cloud Music**, **QQ Music** — lyrics lookup. Lyrics belong to their rights holders. LofiDock only shows them on your screen.
 - **YouTube Data API** — optional full shuffle, using the user's own API key, under the YouTube API Services Terms of Service. https://developers.google.com/youtube/terms
+- **Hugging Face** — the OpenAI Whisper speech model (large-v3-turbo, MIT, in whisper.cpp's format), downloaded only when *Listen along* is turned on. https://huggingface.co/ggerganov/whisper.cpp
 - **GitHub API** — checking for updates.
 
 ## Built-in skin designs

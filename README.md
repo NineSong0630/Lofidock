@@ -38,6 +38,7 @@ English · [简体中文](docs/README.zh-CN.md)
 | **Dock** | Icons grow smoothly under the mouse. Several rows or pages when you have lots of apps. Live window previews, unread badges, and `Ctrl+Alt+1…0` to open the first ten apps. |
 | **Beat bar** | Bars above the Dock that move with whatever is playing. 10 styles, rainbow / neon / gradient / solid colours, and an optional large spectrum on the desktop. |
 | **Music card** | Shows the song playing in any app, with a sharp cover, controls and synced lyrics. Record, sleeve, cassette, CD and polaroid looks. Saves your playlists, plays them hidden in the background, and can play a whole YouTube playlist in true random order. |
+| **Lyrics** | On the wallpaper in several looks, in the taskbar or in a slim pill while you work, or filling a second screen such as the long one in a PC case, with buttons you can touch. |
 | **Wallpapers** | Pictures or videos as wallpaper, changing on a timer, or the song's cover while music plays. Plays Wallpaper Engine's videos smoothly without Wallpaper Engine running. |
 | **Match wallpaper colours** | One switch colours the cards, accent, Dock and beat bars after your wallpaper. Don't like it? *Another set*. Switch it off and your own colours come back. |
 | **Widgets** | Clock, calendar, weather, system monitor and sticky notes. Card, glass, glow and minimal looks; every widget can be moved, resized and recoloured. |
@@ -233,7 +234,8 @@ Open an [issue](https://github.com/NineSong0630/Lofidock/issues) and attach the 
 LofiDock runs on your PC. It has no account, no ads and no analytics. It only goes online for:
 
 - **Weather:** the city name or coordinates you chose are sent to [Open-Meteo](https://open-meteo.com/).
-- **Lyrics:** the song title and artist are sent to public lyrics services (LRCLIB, NetEase Cloud Music, QQ Music). Found lyrics are cached on your PC.
+- **Lyrics:** the song title and artist are sent to public lyrics services (Kugou, NetEase Cloud Music, QQ Music, LRCLIB). Found lyrics are cached on your PC.
+- **Listen along** (off until you turn it on): the speech model is downloaded once from Hugging Face (about 570 MB). The sound that is playing is listened to on your PC only; it is never saved or sent anywhere.
 - **Sharp covers:** when a player's cover is small, the song title and artist are sent to QQ Music, NetEase Cloud Music, Apple iTunes and Deezer in turn (stopping at the first that has it), once per song, and the cover is cached on your PC (at most 50 MB). You can turn this off in the music card's settings.
 - **Full shuffle:** the playlist ID is sent with your own API key to the YouTube Data API.
 - **Updates:** it checks this repository's latest release on GitHub.
@@ -251,7 +253,7 @@ LofiDock runs on your PC. It has no account, no ads and no analytics. It only go
 
 If you're one of these authors and want your credit changed or the skin removed, please [open an issue](https://github.com/NineSong0630/Lofidock/issues). We'll respond quickly.
 
-**Bundled software.** LofiDock includes Rainmeter 4.5.28 (GPL-2.0, unmodified) and is built with Qt / PySide6 (LGPL-3.0) and other open-source libraries. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for all licences and source links.
+**Bundled software.** LofiDock includes Rainmeter 4.5.28 (GPL-2.0, unmodified) and is built with Qt / PySide6 (LGPL-3.0), whisper.cpp (MIT) and other open-source libraries. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for all licences and source links.
 
 **Data.** Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Lyrics and song information belong to their respective rights holders. LofiDock only displays them and doesn't redistribute them.
 

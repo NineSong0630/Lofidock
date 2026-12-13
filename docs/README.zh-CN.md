@@ -21,6 +21,7 @@
 | **Dock** | 鼠标经过时图标会顺滑地放大；程序多了可以多行或分页；悬停预览窗口、新消息红点，`Ctrl+Alt+1…0` 直接打开前 10 个程序。 |
 | **律动条** | Dock 上方跟着音乐跳动的条。10 种样式，彩虹 / 霓虹 / 渐变 / 单色，还能在桌面放一个大频谱。 |
 | **音乐卡片** | 显示正在播放的歌曲：高清封面、控制按钮、同步歌词。唱片、封套、卡带、CD、拍立得多种样子。可以存多个歌单、在后台悄悄播放，YouTube 歌单能真正完整随机播放。 |
+| **歌词** | 放在壁纸上，有多种样式；工作时可以放进任务栏或一颗小胶囊；也能铺满机箱长条屏或第二块屏幕，按钮可以用手指点。 |
 | **壁纸** | 图片或视频当壁纸，可以定时轮换，放歌时还能换成歌曲封面。不开 Wallpaper Engine 也能顺滑播放它下载的视频。 |
 | **跟壁纸自动配色** | 一个开关，卡片、点缀色、Dock 和律动条一起按壁纸配色。不喜欢就点「换一组」，关掉就还原你原来的颜色。 |
 | **小组件** | 时钟、日历、天气、系统监控、便利贴。卡片、玻璃、发光、极简等风格，每个都能拖动、调大小、换颜色。 |
@@ -202,7 +203,8 @@ key 只存在你的电脑上，只会发给 Google 的 YouTube API。
 LofiDock 在你的电脑上运行，没有账号、没有广告、不收集使用数据。只有这些情况会联网：
 
 - **天气**：把你选的城市名或坐标发给 [Open-Meteo](https://open-meteo.com/)。
-- **歌词**：把歌名和歌手发给公开的歌词服务（LRCLIB、网易云音乐、QQ 音乐），找到的歌词缓存在你电脑上。
+- **歌词**：把歌名和歌手发给公开的歌词服务（酷狗、网易云音乐、QQ 音乐、LRCLIB），找到的歌词缓存在你电脑上。
+- **自动听歌**（默认关着）：第一次打开时从 Hugging Face 下载一次语音模型（约 570 MB）。正在播放的声音只在你的电脑上听，不保存，也不发到任何地方。
 - **高清封面**：播放器给的封面太小时，把歌名和歌手依次发给 QQ 音乐、网易云音乐、Apple iTunes、Deezer（找到就停），每首只查一次，封面存在你电脑上（最多 50 MB）。音乐卡片设置里可以关。
 - **完整随机**：用你自己的 key 把歌单 ID 发给 YouTube Data API。
 - **更新**：在 GitHub 上检查本仓库的最新版本。
@@ -210,7 +212,7 @@ LofiDock 在你的电脑上运行，没有账号、没有广告、不收集使�
 ## 版权与声明
 
 - 内置皮肤的版式灵感来自 HipHopium（Mond）、ApexXx-SenSei（Irena）、Nasirivand（Inside Dream）、SugMadik（Shadow Clock）的 Rainmeter 皮肤，由 LofiDock 重新绘制。原作者如希望修改署名或移除，请到 [Issues](https://github.com/NineSong0630/Lofidock/issues) 联系，我们会尽快处理。
-- LofiDock 附带未修改的 Rainmeter 4.5.28（GPL-2.0），使用 Qt / PySide6（LGPL-3.0）等开源软件，详见 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)。
+- LofiDock 附带未修改的 Rainmeter 4.5.28（GPL-2.0），使用 Qt / PySide6（LGPL-3.0）、whisper.cpp（MIT）等开源软件，详见 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)。
 - 天气数据来自 [Open-Meteo.com](https://open-meteo.com/)（CC BY 4.0）。歌词和歌曲信息的版权属于各自的权利人，LofiDock 只显示，不转发。
 - LofiDock 是独立项目，与 Microsoft、Rainmeter、YouTube / Google、Spotify、网易、腾讯及各位皮肤作者没有关联，也没有得到它们的认可或赞助。所有产品名称和商标归各自所有者。
 

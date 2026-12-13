@@ -2,6 +2,45 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.1.8 — 2026-12-13
+
+- Seven new looks for Desktop lyrics: Flowing, Poster, Vertical, Bouncy, Handwritten, Reflection and Stardust; right-click it or go to Settings, Widgets
+  桌面歌词换成七种新样式：流动、拼字、竖排、弹跳、手写、倒影、星尘，右键它或在设置 → 组件里换
+- New: lyrics while you work, in the empty part of the taskbar or in a slim pill above every app. Clicks go through it, it fades when the pointer comes near, Ctrl + drag moves it, its plate can go or come only over busy things, and it can stay over fullscreen apps; turn it on in Settings, Widgets, Desktop lyrics
+  新功能「随身歌词」：工作时也能看着歌词哼歌。可以放进任务栏的空位，也可以是浮在软件上面的小胶囊：点得穿，鼠标靠近会变淡，按住 Ctrl 能拖走，背景可以关，也可以选「自动」：后面很花时才出现，全屏时要不要显示也能选；在设置 → 组件 → 桌面歌词打开
+- New: lyrics on a second screen, such as the long one in a PC case: Record player, Glass folder, Dial or Glass, with buttons you can touch; turn it on in Settings, Widgets, Desktop lyrics
+  新功能「副屏歌词」：歌词铺满机箱上的长条屏或第二块屏幕，有唱机、玻璃夹、转盘、玻璃四款，用手指就能切歌、拖进度；在设置 → 组件 → 桌面歌词打开
+- Desktop lyrics stay readable on busy or very bright wallpapers
+  桌面歌词在花哨或很亮的壁纸上也看得清了
+- Better timed lyrics: the right version for music videos and lyric videos, pauses, skips and new songs are followed at once, other playing speeds too; for Bluetooth headphones all lyrics can be set earlier or later
+  歌词对得更准：官方 MV、歌词影片会挑对版本，暂停、拖进度、换歌马上跟上，倍速播放也对得上；蓝牙耳机声音晚到，可以在设置里整体调早晚
+- Covers and live versions out of time: double-click a line the moment it is sung and the whole song follows; it is remembered
+  翻唱、现场版歌词对不准时：听到哪句开始唱，就双击哪句，整首马上跟着对上，还会记住
+- Much smoother lyrics: twice the frames, letters move by parts of a pixel, and timing corrections glide instead of jump
+  歌词动画顺多了：每秒画的次数翻倍，字可以移动不到一格，校正进度时滑过去不再跳
+- New, Listen along, Timing: it listens and moves every line and word to where it is really sung, covers and live versions too, and remembers; lyrics that turn out to be another song's are replaced; only on this PC, off until you turn it on
+  新功能「自动听歌」的对准时间：自己听歌，把每一句、每个字移到真正唱的时候，翻唱、现场版也能对上，听过一遍就记住；听出歌词是别的歌的，会自己换掉；只在这台电脑上听，默认关着
+- New, Listen along, Write down: a song nobody has lyrics for is written down the first time it plays, and has lyrics from then on; off until you turn it on
+  新功能「自动听歌」的写歌词：哪里都找不到歌词的歌，第一次播放时自己听着写下来，下次播放就有歌词；默认关着
+- Desktop lyrics can stand on the left, in the middle or on the right
+  桌面歌词可以靠左、居中、靠右
+- Lyrics show up much faster and for more songs: several libraries are asked at once, Kugou among them
+  歌词出来得快多了，也找得到更多歌：几个歌词库同时问，多了酷狗
+- More accurate lyrics: the version as long as the one playing is picked, more songs are timed word by word, and small drifts in the playback position are corrected at once
+  歌词更准：挑和正在放的那个版本一样长的，更多歌有逐字时间；播放进度差一点点也会马上校正
+- Music without words no longer says no lyrics were found: you get its title and a line of melody moving with the sound
+  没有歌词的音乐不再写「没找到歌词」，换成歌名和一条跟着音乐起伏的旋律线
+- Fix: the island came out after a song's pop-up closed; pressing play just as a song vanished from the card opened the playlist
+  修复：切歌提示收起时，灵动岛会跟着冒出来；音乐卡上的歌刚消失时按播放键，会误开歌单
+- More lyrics found, and the right ones: names are picked out of long video titles (TV stages, covers, Korean and Japanese songs), and another song's words no longer turn up
+  歌词找得更多、更准：会拆开影片标题里的歌名和歌手，综艺现场、翻唱、韩文日文歌都更容易找到，也不再配成别的歌
+- Fix: Chinese words in the Handwritten lyrics were some thick, some thin
+  修复：「手写」歌词里的中文有粗有细，现在整句都是同一种手写字
+- Fix: lyrics and sharper covers from QQ Music were never found
+  修复：QQ 音乐那边的歌词和高清封面一直找不到
+- Sharp covers for songs from film soundtracks too
+  原声带里的歌也找得到清楚的封面
+
 ## 1.1.7 — 2026-12-09
 
 - New widget, Desktop lyrics: the line being sung floats on the wallpaper with as many lines around it as you like; four text effects, three colours
