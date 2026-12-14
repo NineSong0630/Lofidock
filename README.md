@@ -39,7 +39,7 @@ English · [简体中文](docs/README.zh-CN.md)
 | **Beat bar** | Bars above the Dock that move with whatever is playing. 10 styles, rainbow / neon / gradient / solid colours, and an optional large spectrum on the desktop. |
 | **Music card** | Shows the song playing in any app, with a sharp cover, controls and synced lyrics. Record, sleeve, cassette, CD and polaroid looks. Saves your playlists, plays them hidden in the background, and can play a whole YouTube playlist in true random order. |
 | **Lyrics** | On the wallpaper in several looks, in the taskbar or in a slim pill while you work, or filling a second screen such as the long one in a PC case, with buttons you can touch. |
-| **Wallpapers** | Pictures or videos as wallpaper, changing on a timer, or the song's cover while music plays. Plays Wallpaper Engine's videos smoothly without Wallpaper Engine running. |
+| **Wallpapers** | Pictures or videos as wallpaper, a different one on each screen if you like, changing on a timer, or the song's cover while music plays. Plays Wallpaper Engine's videos smoothly without Wallpaper Engine running. |
 | **Match wallpaper colours** | One switch colours the cards, accent, Dock and beat bars after your wallpaper. Don't like it? *Another set*. Switch it off and your own colours come back. |
 | **Widgets** | Clock, calendar, weather, system monitor and sticky notes. Card, glass, glow and minimal looks; every widget can be moved, resized and recoloured. |
 | **Desktop boxes** | Drop files onto a box to tidy the desktop. Tabs inside each box; boxes can sit in the Dock. |
@@ -236,7 +236,7 @@ LofiDock runs on your PC. It has no account, no ads and no analytics. It only go
 - **Weather:** the city name or coordinates you chose are sent to [Open-Meteo](https://open-meteo.com/).
 - **Lyrics:** the song title and artist are sent to public lyrics services (Kugou, NetEase Cloud Music, QQ Music, LRCLIB). Found lyrics are cached on your PC.
 - **Listen along** (off until you turn it on): the speech model is downloaded once from Hugging Face (about 570 MB). The sound that is playing is listened to on your PC only; it is never saved or sent anywhere.
-- **Sharp covers:** when a player's cover is small, the song title and artist are sent to QQ Music, NetEase Cloud Music, Apple iTunes and Deezer in turn (stopping at the first that has it), once per song, and the cover is cached on your PC (at most 50 MB). You can turn this off in the music card's settings.
+- **Sharp covers:** when a player's cover is small or not sharp enough, the song title and artist are sent to QQ Music, NetEase Cloud Music, Apple iTunes and Deezer in turn (stopping at the first that has it), once per song, and the cover is cached on your PC (at most 50 MB). You can turn this off in the music card's settings.
 - **Full shuffle:** the playlist ID is sent with your own API key to the YouTube Data API.
 - **Updates:** it checks this repository's latest release on GitHub.
 

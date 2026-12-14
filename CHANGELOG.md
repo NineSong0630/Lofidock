@@ -2,6 +2,69 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.1.9 — 2026-12-14
+
+- Each screen can have its own wallpaper, picture or video, the long screen in a PC case too: in Settings, Wallpaper, click a screen, then pick one
+  每块屏幕可以放不同的壁纸，图片和视频都行，机箱上的长条屏也能有自己的：在设置 → 壁纸里点一下那块屏幕，再挑壁纸
+- The Wallpaper page links to a free site for more wallpapers, wide and upright (in Chinese)
+  壁纸页多了推荐的壁纸网站「哲风壁纸」，免费，横屏竖屏都有
+- Lyrics on a second screen are easier to read: the next lines and the times are larger and clearer, and Glass stays readable with very bright covers
+  副屏歌词更容易看清：后面几句和时间更大更清楚，封面很亮时「玻璃」的字也不会糊进底色
+- The Night sky theme is redrawn: the volume ball is a moon, fuller as it gets louder, the calendar shows tonight's real moon, and weather icons, gauges, progress lines and the island follow fine star orbits; the sky is a deep night blue instead of violet and clearer on light wallpapers too
+  「星空」整套重画：音量球是一轮月亮，越大声越圆；日历的数字后面是当晚真实的月相；时钟换成大数字，太阳和月亮绕着它走，数字会翻动；天气图标、仪表、进度条、灵动岛和其他样式都换成细细的星轨，底色改成深夜蓝，不再那么紫，亮色壁纸上也更清楚
+- The music card's Record now lies on a clear deck tinted by your theme, with an arm that lifts, lands and follows the song; CD is a laser disc in a clear case that takes the cover's colour, or yours: right-click, Disc colour
+  音乐卡片「黑胶」换成真的唱机：透明机身跟着主题染色、会抬起落下的唱臂、跟着歌走到最后一圈；「CD」换成透明盒里的镭射光碟，颜色跟着封面变，也能右键 →「光碟颜色」自己选
+- Settings are designed anew: clear frosted glass over your own wallpaper, dark or light at a click, the pages in a slim capsule on the left, colours picked on a ring, every page laid out again
+  设置整个重新设计：透明毛玻璃，透出你自己的壁纸，深色浅色一按就换；页面按钮收成左边一条小胶囊，颜色都在圆环上调；每一页都重新排过
+- Three frosted-glass looks for the lyric line: Glass bar, Glass letters and Glass card
+  随身歌词多了三款毛玻璃样式：玻璃条、玻璃字、玻璃卡
+- The lyric line's backing can be dark or light for good, and Auto follows what is behind it more closely
+  随身歌词的底板可以自己选深色或浅色，「自动」也换得更准：后面变暗，底板就跟着变深
+- Listen along is right sooner: most songs line up after about half a minute the first time
+  「自动听歌」更快对准：第一次听的歌，多半半分钟左右就对上
+- A new app icon
+  换了新图标
+- Less memory: opening Settings again and again, or playing song after song, no longer adds up
+  更省内存：反复开关设置、一直换歌，占用不再越来越多
+- The island has a card of its own in Settings, Widgets, and the four built-in skins share one; the island no longer flashes when opened
+  灵动岛有了自己的设置卡片（设置 → 组件），四款内置皮肤合成一张；灵动岛打开时不再闪一下
+- Settings moves more smoothly: changing pages, scrolling and dragging the window
+  设置界面更顺：切页、滚动、拖动窗口都轻快了
+- Every right-click menu is redrawn: frosted glass, fine icons and real switches, dark or light like Settings; set how clear the glass is in Settings, General, and Card opacity now works on themes too
+  所有右键菜单重新设计：毛玻璃、细线图标、看得清的开关，深浅跟着设置；毛玻璃多透明可以自己调（设置 → 常规 →「玻璃透明度」），组件的「卡片不透明度」现在对主题也有用
+- The island has a new look, Thin glass: one clear sheet with music, calendar and to-dos; Settings, Widgets, Music card, Island look
+  灵动岛多了「薄玻璃」：一整片透明玻璃，音乐、日历和待办都在上面；在设置 → 组件 → 音乐卡片 →「灵动岛的样子」里换
+- Two newly drawn pointer sets, Soft and Ink, rounded with a fine edge; point at any set and click the bin to remove it. If you use an old set, it stays
+  鼠标指针换成两套新画的：柔白和墨黑，圆润、细边；不喜欢的指针，鼠标移到卡片上点垃圾桶就能删掉。正在用旧指针的不受影响
+- Six new calendar looks: Glow, Journal, Polaroid, Beads, Week and Arc, and the Almanac is redrawn. In Glow the day you click lights up; it snows on Christmas and there are fireworks at New Year
+  日历有六款新样式：流光、手账、拍立得、圆珠、一周、弧光，「黄历」也重新画过。「流光」点哪天哪天就亮，圣诞节会下雪，跨年和春节有烟花
+- A day can hold a photo: click it and choose one, or drop a picture on it. Journal and Polaroid stick it onto the calendar; days with a photo are kept
+  日历可以放照片：点一天选一张，或者把图片直接拖到那一天；「手账」和「拍立得」会把照片贴在日历上。有照片的日子会一直留着
+- The calendar's Week strip, Split, Tear-off and Big date are gone; if you used one, you now have Month
+  日历的周历、双栏、撕历、大字去掉了，原来用这些的会换成月历
+- The Paper theme and the Moon style of the volume ball are gone for now; new ones will come
+  「书页」主题和音量球的「月亮」样式先拿掉了，以后会有新的
+- Records are redrawn: misty, quiet colours that follow the cover, a soft shine and a pearl arm; for black, pick Classic black under Record colour
+  唱片全部重画：颜色是淡淡的雾色，默认跟着封面，光泽柔和，唱臂换成珍珠白；想要黑色，在「唱片颜色」里选「经典黑」
+- Sleeve also comes clear now, with the record half out of it: change it under Sleeve type. Cassette is redrawn: a clear tape with hand-written labels lying across the cover
+  「唱片封套」多了一种透明的：唱片从透明封套里露出一半，在「封套」里换。「卡带」也重画了：透明卡带斜压在封面上，标签上手写着歌名
+- The music card's Card, Bar and Big cover are now one look, Card: change its Shape; what you had stays
+  音乐卡片的「卡片」「横条」「大封面」合成一款「卡片」，在「形状」里换，原来选的不变
+- The Night sky Dock, island and volume bar are softer: see-through, at one with the wallpaper, without a hard bright edge; the line of light above the Dock dims when nothing plays
+  「星空」的 Dock、灵动岛和音量条更柔和：底色半透明，和壁纸融在一起，没有生硬的亮边；没放歌时 Dock 上面的光线会变淡
+- In the Starry theme the Cassette, Sleeve and Polaroid looks now show as themselves instead of always becoming a planet
+  星空主题下，音乐卡片选卡带、封套、拍立得也会照样显示，不再一律变成星球
+- A new look for lyrics on a second screen, Film: the whole screen is a strip of film in the cover's colour that winds on with every line, wide or upright
+  副屏歌词新增一款「胶卷」：整块屏是一条胶片，颜色跟着封面，唱一句就往前走一段，横屏竖屏都有
+- Sharper covers: with that switch on, not only tiny covers but any that are not sharp enough are replaced by the large version of the same picture
+  封面更清楚：打开「高清封面」后，不只是很小的封面，不够清楚的也会换成同一张的大图
+- Covers fill their square or circle everywhere: a wide video cover shows the part with the subject, without grey bands
+  音乐封面统一填满正方形或圆形：视频的横封面会自动挑出有人物、有主体的那一块，上下不再补灰边
+- Fixed: with a wallpaper per screen, switching one off after a restart brings your own wallpaper back
+  修好：每块屏幕各放各的壁纸时，重新打开 LofiDock 后再选「不用」，会换回你自己原来的壁纸
+- An empty Dock no longer cuts off its hint
+  Dock 里还没有程序时，提示的字不会再被切掉
+
 ## 1.1.8 — 2026-12-13
 
 - Seven new looks for Desktop lyrics: Flowing, Poster, Vertical, Bouncy, Handwritten, Reflection and Stardust; right-click it or go to Settings, Widgets
