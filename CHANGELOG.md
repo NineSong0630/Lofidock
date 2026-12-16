@@ -2,6 +2,96 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.2.0 — 2026-12-16
+
+- A new look for the lyrics line, Title: thin clear glass with a fine bright edge, the cover, song and progress in one small line, the words across the whole width below
+  随身歌词多了「标题」样式：薄而透的玻璃、一圈细亮边，上面一行小封面、歌名和进度，下面整条是歌词
+- Every look of the clock, weather, system, battery and focus widgets is laid out anew, with equal margins and fine, clear numbers; new looks: Ring and Minimal for the focus timer, List for batteries; cleaner buttons on the music cards
+  时钟、天气、系统、电量、专注的每款样式都重新排过：边距一致、数字用细而清楚的字体；专注计时新增「圆环」「极简」，电量新增「列表」；音乐卡片的按钮也更干净
+- New looks: Stacked and Day ruler for the clock, Hourly for the weather, Full cover and Waveform for the music card, Coming up for the calendar (days left until your notes and the festivals); the 7-day weather is drawn anew. A few near-twins made way: the clock's Rings for Stacked, the system's Dots for Capsules (processor, graphics card and memory), the calendar's Arc and the old Week are one new Week (soft grey, thin figures, a white tile on the day picked, or the whole month); the music card's CD is now one of the Sleeve kinds
+  新样式：时钟「叠字」「日轨」，天气「逐时」（接下来每两小时的温度），音乐卡片「满封面」「声波」，日历「接下来」（这一周，加上你的记事和节日还有几天）；天气「七日」重新画过。几款相近的换掉了：时钟「圆环」→「叠字」，系统「点阵」→「胶囊」（处理器、显卡、内存各一个小胶囊），日历「弧光」和旧「一周」合成新的「一周」（灰色玻璃感、细字、白色方块是选中的那天，可切到按月）；音乐的「CD」并进「唱片封套」
+- The built-in skins are redesigned: fine words straight on the wallpaper. Spaced (Mond) and Gradient (Inside Dream) are drawn finer; the two handwritten ones made way for Tall glass (big clear figures the wallpaper shows through) and Hour dial (the hours on a turning arc); new: Side column, with a dial, the month, temperature, memory and the sun's way in one narrow column
+  内置皮肤重新设计：直接写在壁纸上的细字，没有底板。「宽字」（Mond）和「流光字」（Inside Dream）重新画细；两款手写体换成「高窄」（透出壁纸的玻璃大数字）和「转盘」（沿弧线转动的钟点）；新增「侧栏」：表盘、小月历、温度、内存、日出日落排成一列
+- Lyrics: a complete version comes before one with half the song; when only one site answered, all are asked again a little later; after the last line the lyrics line goes away instead of standing there as if stuck
+  歌词：优先用完整的版本，不再拿到只有半首的；只有一个网站回应时稍后会再查一次；唱完最后一句，随身歌词会自己收起来，不再像卡住一样留在那里
+- Saving a template asks for its name first; on a tall music card the title, progress and buttons grow with it, and the artist stays readable on a small one
+  存模板时会先让你取名字；音乐卡片拉高时，歌名、进度条和按钮跟着变大，缩小的卡片上歌手名也看得清
+- Built-in skins: size, opacity, font, weight, shadow, colours and background can all be set; hover to see the frame and drag a corner to resize
+  内置皮肤：大小、透明度、字体、粗细、阴影、颜色、背景都能调，鼠标移上去会出现边框，拖边角直接改大小
+- Templates keep their wallpaper file too: delete the picture or video and the template still brings it back
+  存模板会连壁纸文件一起留一份：原来的图片或视频删掉了，切回那个模板照样回得来
+- Lyrics: songs with a show's name and OP in the title and extended remixes are found too, and repeated parts are followed
+  歌词：标题里夹着作品名和 OP 的歌、加长的混音版也找得到了，重复唱的段落会跟着接上
+- Wallpaper page: wallpapers you just subscribed to in Wallpaper Engine show up at once, first in the list
+  壁纸页：新订阅的 Wallpaper Engine 壁纸马上就会出现，而且排在最前面，不用重开软件
+- Easier on the processor: Settings no longer keeps laying itself out while it just stands open
+  更省处理器：设置窗口开着不动时，不再一直重新排版
+- Less memory, and a batch of small fixes: colours not following a new wallpaper saved under the same name, two identical mice on one receiver shown as one, song pop-ups switching themselves on when the island was turned off and on again, and more
+  更省内存，也修好了一批小问题：换同名壁纸后颜色没更新、同一个接收器上两个同款鼠标只显示一个、关掉再打开灵动岛时切歌提示自己打开等
+- Smoother glass: no more grain, and the wallpaper is far more out of focus, no longer blotchy; Glass clarity lets the desktop behind show from 80% on
+  毛玻璃更光滑：去掉了一颗一颗的颗粒，壁纸磨得更开，不再一块一块；「玻璃透明度」从 80% 开始才慢慢透出后面的桌面
+- Lists in Settings stop between whole rows and every box keeps its round corners: nothing is cut in half
+  设置里的列表只停在整行之间，每个框都有完整的圆角，不再切掉半行
+- Fixed: an update switched Start with Windows back on; a Dock icon was swapped for another program while its drive was unplugged; the last words of a note were lost when quitting right away; a switched-off network drive froze the app; pointer packs with Chinese names went in wrong; the turntable's arm was misplaced on scaled second screens
+  修好：更新后「开机自动启动」自己打开；移动硬盘没接上时 Dock 图标被换成别的程序；刚打完便利贴就退出会丢字；网络硬盘关着时卡住；中文名的鼠标指针包装错；屏幕有缩放时副屏唱机的唱臂位置不对
+- Fixed: the calendar was drawn bigger or smaller than its card (in the settings' previews, and on screens not at 100% scaling)
+  修好：日历的内容和卡片大小对不上（设置页的预览里，以及屏幕缩放不是 100% 的电脑桌面上）
+- Sharp covers for fan covers and unreleased videos: turn on Covers with your YouTube key in the music card's settings, and when no music store has the song your own YouTube key finds the video's large picture (its title and channel are sent to Google; off by default)
+  翻唱、没上架的影片也能有清楚的封面：音乐卡片设置里打开「用 YouTube 密钥找封面」，音乐网站都没有时，用你自己的 YouTube 密钥找到那支影片的大图（影片名和频道名会发给 Google，默认关闭）
+
+## 1.1.10 — 2026-12-15
+
+- The glass of Settings: General → Glass clarity goes smoothly from frosted to fully clear, at the right end you see the desktop behind as it is; the frost is made from the wallpaper really on your desktop (a moving one too); the rail and the big pane are still two pieces with the desktop between. Dragging the window is much smoother too
+  设置窗口的玻璃：常规 →「玻璃透明度」从磨砂一路渐变到完全透明，拉到最右直接看到后面的桌面；磨的是你桌面上真正那张壁纸（动态壁纸也认得）；竖胶囊和大面板还是分开的两块，中间直接是桌面。拖动窗口也顺多了
+- The island is cleaner: no grey shadow around it; frosted is a plain quiet grey, clear lets the desktop show through, with one hairline edge
+  灵动岛重新设计得更简洁：去掉了四周的灰影子，磨砂是一块干净的灰，透明则直接透出桌面，只留一根细边
+- The taskbar battery strip no longer covers an app button that comes up under it later: it moves to an empty spot
+  任务栏电量条不再盖住后来打开的软件按钮：它下面冒出按钮时会自己挪到空的地方
+- Auto-sync now uses a more accurate, much lighter listening model (SenseVoice): word times are closer, half a minute of a song is worked out in seconds instead of over a minute, with a third of the memory; the model download is 238 MB instead of 574 MB and the old one is removed. Intros and solos without singing don't count towards a song's listening time
+  自动对齐换成更准更轻的听歌模型（SenseVoice）：每个字的时间更准，半分钟的歌几秒就算完（以前要一分多钟），内存只用三分之一；要下载的模型从 574 MB 变成 238 MB，旧模型会自动删掉。前奏、间奏这种没唱的片段不算进每首歌的听歌时间
+- Lyrics versions are more accurate: the sites' words are compared and the version they agree on is used, so a dialect cover or a by-ear transcription under the same name and length is passed over. Lyrics saved before are checked once more, in the background, the next time the song plays
+  歌词版本更准：几个歌词网站互相比对内容，大家一致的那份才用；名字和长度都对、但其实是方言翻唱或听写错字的版本不再被选上。以前存下的歌词，下次播放时会在后台再核对一次
+- The music features use less: nothing is told when what's playing hasn't changed; the lyrics line stops redrawing while paused and draws its plate once; unusable lyric files aren't read over and over; the spectrum is worked out in one step and not at all in silence; while paused the side-screen lyrics and the island stop redrawing; a hidden music widget doesn't wake up at all; auto-sync listens to a song for 70 s at most
+  音乐部分更省资源：播放信息没变就不再到处通知；暂停时歌词条不再一直重画；歌词底板只画一次；没用的歌词文件不再反复读；律动条的声音分析一步算完，没声音时干脆不算；暂停时副屏歌词和灵动岛不再一直重画；音乐部件隐藏时完全不醒来；自动对齐每首歌最多听 70 秒
+- Fixed: when a page had few settings, the buttons at the bottom of the right panel (such as Delete this set) were cut off
+  修好：设置右边面板设置项少时，底下的按钮（如「删掉这套」）会被切掉一截
+- Lyrics line with two lines is tighter, with a larger cover; both lines are centred by default, or left-aligned in Settings; finer letters and a lighter plate and shadow
+  随身歌词显示两句时更紧凑：两行靠近、封面变大；两句默认居中，也可以在设置里改成靠左；字改细、底板和阴影更轻，不再显得粗重
+- Sharper covers: blown-up small pictures are passed over for a sharper one elsewhere; for a video no store lists, the song is recognised from its lyrics and its real album cover is used (never a compilation's, a TV show's or a live album's)
+  封面更清楚：糊的（小图放大来的）不再用，会继续去别的地方找；没上架的视频会靠歌词认出是哪首歌，换上那首歌的正式专辑封面（合辑、综艺、现场版的不用）
+- Applying a layout no longer changes your own lyrics line, auto-sync and calendar settings
+  套用布局不再改掉你的随身歌词、自动对齐和日历的个人设置
+- Auto-sync uses less: songs whose lyrics are known to fit are not listened to again and again, with a rest between listens
+  自动对齐少占资源：歌词已经确定对上的不再反复去听，两次之间至少歇一会
+- Fixed: Save current layout did nothing (an invisible empty panel lay over the right column of the Layouts page)
+  修好：存档页的「保存当前布局」按了没反应（右栏被一块看不见的空板盖住）
+- Applying a layout brings back its Wallpaper Engine wallpaper even when Wallpaper Engine was closed; after a wallpaper change, Settings' glass no longer shows mismatched blocks
+  应用布局时，布局里存的 Wallpaper Engine 壁纸没开着也会换上；换壁纸后设置的毛玻璃不再出现一块块颜色对不上的方块
+- Fixed: after dragging an edge of Settings, the window could keep following the mouse and take no clicks, so buttons such as Save current layout did nothing
+  修好：拖设置窗口的边框后，窗口有时会一直跟着鼠标变大变小，整个设置界面都点不动（「保存当前布局」等按钮没反应）
+- Settings no longer blinks while you drag an edge to resize it
+  拖边框调整设置窗口大小时不再闪
+- The resize arrows no longer stay on all over Settings after the mouse touched its edge
+  鼠标碰过窗口边后，整个设置里不再一直显示改大小的箭头
+- Settings feels smoother: style thumbnails update one at a time instead of all at once every second
+  设置更顺：组件样式小图轮流更新，不再每秒卡一下；页面排版不再空转
+- Opening the Rainmeter page no longer flashes small windows
+  打开 Rainmeter 页时不再闪出几个小窗口
+- The lyrics cards stack one per row in a narrow window, so their words are never cut
+  随身歌词等三张卡片在窄窗口里改成一行一张，字不再被截断
+- Covers with white bands at the sides now fill their frame; a TV show or live album's sleeve is no longer taken for the record's
+  封面左右有白边的歌，封面会去掉白边填满；不再拿综艺节目、现场版的封面当原版
+- Fixed: switching theme or light/dark only half recoloured Settings; a lyrics lookup error left a song without lyrics
+  修好：换主题或明暗时颜色只换一半；找歌词出错后这首歌一直没有歌词
+- Calendar styles drawn on their own sheet (Polaroid, Beads, Week, Arc) take the background colour you pick, as one sheet instead of a card under a sheet
+  日历「拍立得」「圆珠」「一周」「弧光」可以自选背景颜色（纯色或渐变），纸卡就换成这个颜色，不再多套一层卡片；字的深浅自动跟着变
+- The calendar's Journal style is folded into Polaroid
+  日历「手账」并进「拍立得」
+- Smoother: the desktop calendar keeps what it drew, the system widget reads its numbers in the background, settings lay out once
+  更顺：桌面日历画好的图会记住，不再每次从头画；系统组件在后台读网速和硬盘；设置排版不再重复计算
+- Saving settings is faster; double-clicking a page no longer maximizes the window; search results close when you click elsewhere
+  保存设置更快；双击页面空白不再把窗口放大；搜索结果点别处会收起
+
 ## 1.1.9 — 2026-12-14
 
 - Each screen can have its own wallpaper, picture or video, the long screen in a PC case too: in Settings, Wallpaper, click a screen, then pick one
