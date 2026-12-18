@@ -2,6 +2,55 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.2.1 — 2026-12-18
+
+- Dock auto-hide: a theme's edge effects hide with it, and the Dock no longer bobs up and down while the pointer rests on the bottom edge
+  Dock 自动隐藏：主题的边框特效跟着一起藏好；鼠标停在屏幕底边时 Dock 不会一直弹上弹下
+- Pulling one edge of a widget: looks that can show more do (more days on a wider weather card, more hours on Hourly, up to 10 days on a taller 7-day, more to come on Coming up, more hours on a taller Dial); the others grow or shrink in shape, never a gap or stretched words
+  拉组件的一条边：能多显示的就多显示（天气拉宽多几天、逐时拉宽多几个小时、七日拉高最多 10 天、「接下来」拉高多几件事、转盘拉高多几个小时），其他的整个等比变大变小，不会留空也不会把字拉变形
+- The sound panel is clearer: "All sound" and "Music only" tabs instead of a switch, with a line saying where sound plays now; the volume ball's menu too
+  声音面板更好懂：「全部声音」「只有音乐」两个标签代替开关，最上面直接写现在声音从哪里出；音量球菜单也一样
+- Fix: "Music only" didn't recognise music apps from the Microsoft Store (such as Spotify from the Store), so the music didn't move
+  修复：「只有音乐」认不出微软商店装的音乐软件（如商店版 Spotify），音乐没被换过去
+- A volume for each program: in the sound panel and by the volume ball, everything making sound has its own slider (three games, three sliders), silent ones folded into one line; click its icon to mute. Sorted by speaker when more than one is in use
+  每个程序都能单独调音量：声音面板和音量球里，正在出声的程序各有一条滑杆（开几个游戏就有几条），没出声的收成一行，点图标静音；声音从不同音响出来时按音响分开
+- Click the LofiDock icon in the taskbar's corner for the sound panel, no volume ball needed, now on the same frosted glass as the menus; settings now open with a double-click, or right-click, Open settings
+  点一下任务栏右下角的 LofiDock 图标，就打开音量面板（不用开音量球），面板换成和右键菜单一样的毛玻璃；打开设置改成双击图标，或者右键 →「打开设置」
+- Every window that pops up is frosted glass now, dark or light as the settings are: questions, renaming, what's new, folders, playlists, calendar notes, reminders, adding programs, Launchpad, power, batteries, window previews, colours
+  所有弹出来的窗口都换成毛玻璃，深浅跟着设置走：确认框、改名、更新说明、文件夹、歌单、日历记事、日程提醒、添加程序、启动台、电源、电量、窗口预览、选颜色
+- Lyrics on the second screen: the volume lies under the buttons, pull it with a finger or tap the speaker to mute; tapping that screen no longer drags the mouse over to it
+  副屏歌词：按钮下面多了音量，手指一拖就能调，点喇叭静音；用手指点副屏，鼠标留在原来的地方，不再飞过去
+- Eight more looks for lyrics on the second screen: Clear record, Full photo, By the window, Pocket player, Ticket, Disc, Refraction and Halo, each with a picture in the settings; Full photo follows your wallpaper or shows a photo of yours
+  副屏歌词多了八款：透明唱片、整屏照片、窗边、小机器、票根、光碟、折光、光晕；设置里每款都有预览图，「整屏照片」可以跟着壁纸，也可以用自己的照片
+- New playback controls on the second screen: the time travels with the progress, buttons give way and spring back, pause melts into play, and the progress line can be dragged
+  副屏歌词的播放控制重新设计：时间跟着进度走，按下去会轻轻回弹，暂停会慢慢变成播放；进度条可以按住拖
+- Fix: the icon in the taskbar's corner sometimes went blank, and Layout templates was missing from its menu
+  修复：任务栏右下角的图标有时变成空白；右键菜单里「布局模板」不见了
+- Video wallpapers bigger than 4K get a 4K copy made in the background, so the processor is no longer kept busy; your own file isn't touched, and the wallpaper settings can turn it off
+  比 4K 还大的视频壁纸会在后台自动转一份 4K 的来播，处理器不用再一直忙着；原来的文件不动，壁纸设置里可以关掉
+- The Column skin redrawn: the dial, rings and bar in fine lines, everything on the same two edges, past days fainter; no stray dash when there is no weather
+  「侧栏」皮肤重画：表盘、圆环和进度条都换成细线，左右对齐，过去的日子淡下去；没有天气数据时不再多出一条小横线
+- Arrange the built-in skins yourself: right-click, Move the pieces, and drag the calendar, rings or clock one by one; they line up with each other, and one click puts them back
+  内置皮肤的每一块都能自己摆：右键 →「移动各部分」，日历、圆环、时钟一块一块拖到喜欢的位置，靠近别的块会自动对齐，也能一下恢复原样
+- The speaker list is sorted: speakers and headphones first, monitors and the optical socket you've never used folded into one line; pick one once and it stays in the list
+  音响列表分好类：音响和耳机列在外面，没用过的显示器、光纤口收成一行，点开才看到；选过一次就一直留在外面
+- Lyrics no longer come in pinyin or romaji when the original is there, even when the title isn't in Chinese
+  歌词不再出拼音或罗马字版本（歌名不是中文时也认得出），有中文原版就用原版
+- The lyrics line lets you pick the font (YaHei, DengXian, Kai) and weight; it starts with the bolder letters again
+  随身歌词可以选字体（雅黑、等线、楷体）和粗细，默认换回原来较粗的字
+- Built-in skins: no frame any more; bring the mouse near an edge or corner and a small grip shows there
+  内置皮肤：不再有边框；鼠标靠近边或角时，才在那里出现一小段拖动条
+- Lock a single widget (right-click, or in its settings): it stays put and lies under the others, so the ones over it can still be dragged
+  每个组件都能单独锁定（右键 →「锁定这个组件」，设置里也有）：锁定后拖不动，也沉到最下面，叠在它上面的组件照样能拖
+- The beat bars above the Dock are finer: as many as its width has room for, or as many as you pick
+  Dock 上方的律动条更细更密：条数按 Dock 的宽度自动来，也能自己调
+- Fix: on a see-through taskbar the battery reading drifted to the middle; it now sits by the weather, and the lyrics line finds its place better too
+  修复：任务栏透明时，任务栏上的电量会跑到中间；现在紧挨着天气，随身歌词找位置也更准
+- Fix: Widget settings… on a built-in skin opened the Rainmeter page; on any widget it now opens that widget's own settings
+  修复：右键内置皮肤点「组件设置…」会跳到 Rainmeter 页；现在右键任何组件，都直接打开它自己的设置
+- Right-clicking a downloaded Rainmeter skin opens LofiDock's own menu: look, colours, refresh, always on top, close (Ctrl + right-click for Rainmeter's own)
+  右键下载来的 Rainmeter 皮肤，出现的是 LofiDock 自己的中文菜单，原来的英文菜单不会再先闪一下：换样式、换颜色、刷新、总在最前面、关掉（按住 Ctrl 右键还是原来的菜单；皮肤自己有右键功能的照旧）
+
 ## 1.2.0 — 2026-12-16
 
 - A new look for the lyrics line, Title: thin clear glass with a fine bright edge, the cover, song and progress in one small line, the words across the whole width below
