@@ -2,6 +2,47 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.2.2 — 2026-12-19
+
+- The calendar can show your Google or Outlook events: paste a calendar link and days with something on get a small dot. Read only, no sign-in
+  日历能显示 Google、Outlook 的日程：贴一条日历链接就行，有事的日期亮一个小点，只看不改，不用登录
+- New widget, Countdown: days to a birthday, anniversary or trip, repeating yearly or by the lunar calendar, in three looks
+  新组件「倒数日」：生日、纪念日、旅行还有几天，可以每年重复，也可以按农历，三种样式
+- The island can keep text you copied, one click to copy it again; never saved to the PC, passwords left out unless you allow them, off by default
+  灵动岛可以留着复制过的文字，点一下再复制一次；不存到电脑，像密码的不记（刷初始号时可以打开），默认关着
+- Screenshots on the island: take several, or pick some, and copy them all at once; pin one on the screen to look at while you work; the Snipping Tool's own notification goes away. Off by default
+  截图放进灵动岛：连着截几张，或者自己挑几张，一次复制再贴出去；一张图能钉在屏幕上，随时对着看；右下角那个通知会收起来，默认关
+- See all your screenshots in a large window by year, month and day, pick several to copy or drag; they can also be sorted into date folders, and put back in one click
+  截图能看全部：大窗口按年、月、日排好，挑几张一次复制或拖走；还能把截图自动放进年月日文件夹，随时一键放回原样
+- Three new looks of clear glass for the island: one line, lock screen and panes (which takes the place of all at once)
+  灵动岛多了三款透明玻璃的样子：一条、锁屏样式、几片玻璃，后面的画面会柔柔地透出来；「一眼看完」换成了「几片玻璃」
+- The volume keys can show a thin frosted strip instead of Windows' own pop-up; turn it on on the Volume ball page
+  按音量键时可以改用细细的毛玻璃提示，代替 Windows 自己的，在音量球页打开
+- With a scene wallpaper, LofiDock opens Wallpaper Engine again after a restart (once closed for a video, it never came back by itself)
+  用场景壁纸时，重启电脑后 LofiDock 会帮你打开 Wallpaper Engine（之前换成视频壁纸关掉它，就不会再自己回来）
+- Every outline and round corner redrawn: crisp thin lines, no ragged edges
+  所有边框和圆角重新画过：细线清楚，没有毛边
+- Stopping or changing a video wallpaper no longer freezes the desktop, also on a busy PC
+  停掉或更换视频壁纸时不再卡住桌面，电脑很忙时也一样
+- Making the 4K copy of a very large video is much gentler: slower while you use the PC, paused during full-screen games, and about half the memory
+  太大的视频转成 4K 时安静得多：你在用电脑时放慢，全屏游戏时暂停，内存也只要以前的一半左右
+- Fewer small hitches: the system monitor, floating lyrics, volume ball and battery strip no longer hold up the picture while they ask Windows
+  桌面小卡顿更少：系统监控、随身歌词、音量球、电量条看 Windows 时，都不再让画面等
+- Settings feel smoother: the other pages are prepared in small steps while you aren't using the window
+  设置页打开后更顺，其他页在你没碰窗口时分小步备好
+- Fix: with the music card closed, Music only was missing from the volume ball, the taskbar icon and the island
+  修复：没开音乐卡片时，音量球、任务栏图标和灵动岛里找不到「只有音乐」，现在都有
+- Fix: opening the timer in the island left old pictures lying on top of each other
+  修复：灵动岛点开计时后，旧画面一层层叠在一起擦不掉
+- Downloaded pointer packs come in by themselves: onto the list, the archive moved from Downloads to LofiDock's folder, one click to open it; rar and 7z too
+  下载好的鼠标指针包自动收进来：加到列表里，安装包从「下载」移到 LofiDock 的文件夹，一按就能打开；rar 和 7z 也行
+- Fixed the black frame round the small tips under the pointer; they are round frosted glass now, and long ones wrap
+  修好：鼠标停住时的小提示外面有一圈黑边；现在是圆角毛玻璃，长的会换行，不再拉成一长条
+- Widgets in Settings always starts at all the widgets, not inside the last one; clicking Widgets again also brings you back
+  设置里的「组件」每次都从全部组件开始，不再停在上次打开的那一个；在里面再点一次左边的「组件」也会回来
+- Fixed Tidy up changing the text of the sticky notes' Recently deleted button
+  修好点「排整齐」时，便利贴「最近删除…」按钮的字跟着变
+
 ## 1.2.1 — 2026-12-18
 
 - Dock auto-hide: a theme's edge effects hide with it, and the Dock no longer bobs up and down while the pointer rests on the bottom edge
