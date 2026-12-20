@@ -2,6 +2,29 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.2.3 — 2026-12-20
+
+- Several screenshots in a row now lie side by side on the island: click the ones you want; those with a tick are copied, ready to paste (instead of Copy all)
+  连着截几张时，灵动岛把小图排成一排：点哪张就复制哪张，打了勾的就是已经复制好的，直接去粘贴（代替原来的「一起复制」）
+- See all your screenshots: the strip itself opens into the large window, its pictures flying to their places; years and months redesigned; pick the page, a day or a month at once to copy or delete, and Shift picks a run
+  看全部截图：那一条会自己展开成大窗口，小图飞到各自的位置；左边的年月重新设计；可以全选本页、一天或一个月，一次复制或删除，按住 Shift 能连着选
+- Lyrics get better the more you play a song: one that came with times for whole lines only is listened to a little further each time, until every word is in place; songs with exact times cost nothing more
+  歌词越听越准：只有整句时间的歌，每播一次就多听一段没听过的，慢慢把每个字的时间都对准；本来就有逐字时间的歌不多占电脑
+- Larger, sharper covers: 1200×1200 where there is one, with a second store asked when the first one's is smaller; room for kept covers up from 50 to 300 MB
+  封面更大更清楚：先拿 1200×1200 的，第一家不够大就再问一家；存封面的空间从 50 MB 加到 300 MB
+- Click the cover on the island and Chrome or Edge turns to the very tab that plays the song, not just to its window
+  点灵动岛上的封面：Chrome、Edge 会直接跳到正在放这首歌的标签页，不再只是打开浏览器
+- The volume ball redesigned: eight looks of clear glass and fine lines, with Dial, Cover and Slim bar new; its settings show the ball large and live (turn the wheel over it) and what it opens
+  音量球重新设计：八款透明玻璃和细线的样子，新增「刻度」「封面」「细条」；设置页中间是放大的真球，滚轮在上面就能调音量，点开后的样子也直接看得到
+- Fix: the Widgets page in the settings sometimes filled only its left half; the name shown on a widget no longer lies on a dark band
+  修复：设置里的「组件」页有时只铺满左半边；鼠标移到组件上时，名字下面不再垫一条黑的
+- Fix: with the Dock hiding by itself, selecting text down to the screen's edge no longer calls it out, so the page scrolls on; the island hidden at the top likewise. Dragging a file there still brings the Dock
+  修复：Dock 自动隐藏时，按住鼠标往下选文字、让页面继续滚动，Dock 不再跳出来挡住；藏在顶上的灵动岛也一样。把文件拖到底边，Dock 照样会出来
+- Fix: the large screenshots window and the countdown window no longer stay over everything; other windows can cover them
+  修复：看全部截图的大窗口、倒数日的窗口不再一直挡在最上面，点别的窗口就能盖住它
+- Fix: with WeChat closed to the taskbar's corner, its Dock icon brings that window back instead of opening a new sign-in; Launchpad and boxes too
+  修复：微信按 × 收到右下角后，再点 Dock 上的微信会打开原来的窗口，不再跳出新的登录窗口；启动台和收纳盒也一样
+
 ## 1.2.2 — 2026-12-19
 
 - The calendar can show your Google or Outlook events: paste a calendar link and days with something on get a small dot. Read only, no sign-in
