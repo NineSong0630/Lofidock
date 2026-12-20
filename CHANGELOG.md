@@ -2,6 +2,21 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.2.4 — 2026-12-20
+
+- A video dragged onto the island that is too big for a chat gets a smaller copy beside it, sound kept, ready to drag over; the video itself is left alone. Pick the limit (20, 100 or 200 MB) or switch it off
+  拖进灵动岛的视频太大、聊天软件不给发时，旁边会多放一份压小的，直接拖进聊天窗口就行；原来的视频不动，声音保留。多大以内可以自己选（20、100、200 MB），也可以不压
+- The volume ball's settings now have the volume of each program below them; the silent ones are folded into one line
+  音量球的设置页下面，可以直接调每个程序的音量；没出声的收成一行
+- A smoother start: widgets come up one after another instead of all in one go
+  打开更顺：启动时组件一个一个出来，不再一口气卡住一下
+- Smoother settings: changing between light and dark and turning to a page for the first time are much quicker
+  设置页更顺：切换深浅色、第一次翻页都快了很多
+- Lyrics of the wrong song are noticed and replaced sooner; songs that never match are no longer listened to on and on
+  歌词放错歌时更早发现、更早换；一直对不上的歌不再听个没完，少占电脑
+- Fix: in a narrow settings window the ring around the picked volume ball is no longer cut off
+  修复：设置窗口缩窄时，音量球的选中圈不再被切掉一点
+
 ## 1.2.3 — 2026-12-20
 
 - Several screenshots in a row now lie side by side on the island: click the ones you want; those with a tick are copied, ready to paste (instead of Copy all)
