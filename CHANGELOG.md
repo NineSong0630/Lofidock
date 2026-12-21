@@ -2,6 +2,49 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.2.5 — 2026-12-21
+
+- The island tells you about system changes: brightness, Caps Lock, muting the mic, switching headphones or speakers, plugging the charger in or out each show as one slim line for a moment (Settings → Island → System changes; each can be turned off)
+  灵动岛会说系统变化了：调亮度、按大写锁定、麦克风静音、换耳机音箱、插拔充电时，伸出一条细细的小胶囊，一秒多就收回（设置 → 灵动岛 →「系统变化」，每样都能关）
+- The sound panel has two new buttons: Microphone mutes it in one click (a small orange dot on the Dock while muted), and Stay awake keeps the PC from sleeping for 1 hour, 2 hours or until turned off
+  音量面板多了「麦克风」和「别睡着」两个按钮：一下静音麦克风（静音时 Dock 角上有个橙色小点）；别睡着可选 1 小时、2 小时或一直开着
+- While a window fills the screen the Dock eases into a solid colour and turns back to glass on the desktop (can be turned off in the Dock's colours); the glass now follows the windows behind it right away
+  有窗口铺满屏幕时，Dock 慢慢变成不透明的实色，回到桌面再变回玻璃（Dock 颜色里可以关）；玻璃后面的窗口一换，马上跟着变
+- Wallpapers can follow a schedule: one each for morning, midday, evening and night, or one per weekday (Wallpaper → Pictures → Schedule)
+  壁纸可以按时间安排：早上、中午、傍晚、夜里各一张，或一星期每天一张（壁纸 → 图片 →「按时间安排」）
+- Message alerts can now include Windows notifications: programs like Claude or Mail that pop a notification in the corner instead of flashing get the island's word and the Dock's red dot too; only which program is looked at, never what it says. Message alerts on the island now show the program's own icon
+  新消息提醒多了「Windows 通知也算」：Claude、邮件这类只在右下角弹通知、不在任务栏闪的程序，灵动岛也会说一声，在 Dock 上的也出红点；只看是哪个程序，不读内容。灵动岛的消息提醒现在显示那个程序自己的图标
+- Bilingual lyrics: songs in other languages get a Chinese translation under each line, on the music card, the island and the desktop lyrics (Settings → Music card → Bilingual lyrics; off by default)
+  双语歌词：外文歌的每一句下面多一行中文翻译，音乐卡片、灵动岛和桌面歌词都有（设置 → 音乐卡片 →「双语歌词」，默认关着）
+- When a web page and a music app both play, right-click the music card → Which one to control
+  网页和音乐软件都在放时，音乐卡片右键「控制哪一个」可以选定其中一个
+- Fixed: after closing Wallpaper Engine, video wallpapers on two screens kept dropping in turn and flickered on and on
+  修好：关掉 Wallpaper Engine 后，两块屏幕的视频壁纸会轮流掉下来、一直闪
+- One background for everything: Settings → Widgets → Shared by all → Background sets what the Dock, desktop widgets, the island and the volume ball stand on: colour, frosted glass, clear, or the new liquid glass (what is behind shows through, bent in at the edge like crystal, with a fine light round it). Each can still pick its own; the default is the colour it always had, so nothing changes until you choose
+  背景统一了：设置 → 组件 → 所有组件共用 →「背景」，一处设好，Dock、桌面组件、灵动岛、音量球都垫同一种：颜色、磨砂玻璃、透明，或新的液态玻璃（后面透过来，边上像水晶一样弯进去，带一圈细光）。每样东西也能单独选；默认还是原来的颜色，样子不变
+- With the PC locked or the screens off every animation and beat bar stops (as under a full-screen game) and carries on the moment you are back; with the music paused and the desktop still it looks round less often too, so it uses less power
+  锁屏或关掉显示器时，所有动画和律动条都停下（跟全屏游戏时一样），回来马上接着动；歌暂停、桌面没人动时也查得更少，平时更省电
+- Settings' Look page, switching light and dark, What's new and the app picker no longer stand still for a moment; left on for long, the memory the lyrics took is handed back on its own
+  打开设置的「外观」、深浅色切换、「更新了什么」、选程序窗口都不会再卡一下；长时间开着，歌词占的内存也会自己放掉
+- Safer settings: restoring a backup keeps today's stickies, calendar notes, countdowns and playlists; backups you made yourself are no longer pushed out by automatic ones; a settings file another program holds is never written over; a change made just before quitting is saved; lyrics you fixed by hand are never cleared
+  设置备份更稳：还原旧备份时，便利贴、日历记事、倒数日和歌单保留现在的；手动备份不会被自动备份挤掉；设置文件被别的程序占着时不会被盖掉；退出前刚改的设置也会存好；手动改过的歌词不会被清掉
+- Fix: the hand-drawn ring round a calendar note never closed
+  修复：日历记事的手绘圆圈画不满
+- Songs change more smoothly on the second-screen lyrics and the Dock's record looks: the record, its light and the glass are drawn once, where after a few songs they were drawn again and it stood still a moment; settings closed and opened again at once no longer gives an error
+  副屏歌词和 Dock 上的唱片样子换歌更顺：唱片、光、玻璃这些跟歌无关的图只画一次，以前换几首歌后要重画，会卡一下；关掉设置马上再打开偶尔报错，也修好了
+- Fix: pulling the volume with a finger on a second screen (such as the one in a PC case) made it jump between the finger and 0, its number flashing; the By the window look is gone too, and if you had it you now have Clear record
+  修复：在副屏（比如机箱长条屏）上用手指拖音量时，音量会在手指的位置和 0 之间来回跳，数字一直闪；另外拿掉了「窗边」样式，选过的换成「透明唱片」
+- New message alerts can now come "Also while full screen": over a full-screen video or game a message still pops up at the top for a few seconds; songs and screenshots stay quiet
+  新消息提醒多了「全屏时也提醒」：看视频、玩游戏全屏时，有人发消息也在屏幕顶上弹一下，几秒后自己收回；歌名和截图照样不弹
+- Fix: "What's new → Show" in the settings no longer flashes a small white window first
+  修复：设置里点「更新了什么 → 看看」，不会再先闪一个白色小窗口
+- Fix: after LofiDock closed Wallpaper Engine, a video wallpaper could flicker on and on until the Dock was restarted (two screens, a video on one)
+  修复：让 LofiDock 关掉 Wallpaper Engine 后，视频壁纸可能一直闪，要重开 Dock 才好（两个屏幕只给一个放视频时）
+- "All screenshots" now has your screen recordings too: the Snipping Tool's videos sit with the screenshots by day, each with how long it runs; click to play, copy or drag it into a chat to send the video itself; at the top you can show only screenshots or only recordings
+  「看全部截图」里也有录屏了：截图工具录的视频跟截图一起按天排，小图左下角标着时长；点开就放，复制或拖进聊天发的是视频本身；顶上可以只看截图或只看录屏
+- Fix: a game launcher run as administrator (Silver Palace, for one) now comes up when its Dock icon is clicked and goes down on the next click, like any other app; before, nothing happened
+  修复：以管理员身份运行的游戏启动器（比如白银之城），点 Dock 上的图标能叫出来、再点一下能收回去，跟别的程序一样；以前点了没反应
+
 ## 1.2.4 — 2026-12-20
 
 - A video dragged onto the island that is too big for a chat gets a smaller copy beside it, sound kept, ready to drag over; the video itself is left alone. Pick the limit (20, 100 or 200 MB) or switch it off
