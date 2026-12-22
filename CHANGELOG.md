@@ -2,6 +2,39 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.2.6 — 2026-12-22
+
+- Your switches change only when you change them: updates, older layouts, themes and backups leave them as they are. A switch that is new comes switched off after an update
+  你的开关只有你能改：更新、套用旧布局、导入主题、还原备份，都不会再把开关打开或关掉；以后新加的开关，更新后先关着，等你自己开
+- Lyrics fall into place sooner and closer: with listening on they are matched while it still listens; a chorus follows the way it was sung before; a song without word times is heard through once and follows the singing more closely the next time
+  歌词对得更快更准：开着「自动听歌」时，边听边对，不用等；副歌这类重复的句子，会照前面真的唱过的快慢走；没有逐字时间的歌，第一遍就听完整首，下次放会更贴着唱
+- Start work: put the programs, folders, files and web pages a task needs into one set; one click on its Dock icon opens them all, never twice. Everything open now can go in at once (right-click the Dock → Add → Start work)
+  一键开工：把做工要开的程序、文件夹、文件和网页放成一组，点一下 Dock 上的图标就全部打开，开着的不会再开一次；能把现在开着的一次放进去（右键 Dock →「添加」→「一键开工」）
+- Read text off the screen: press Alt+Q, drag over any words on the screen as if they were text and they are copied, from pictures, videos and pages that won't let you copy (leave it if you don't want it: until you switch it on it is nowhere to be seen; then pick a key of your own, or keep it in the right-click menus only)
+  框选认字：不用先截图，按 Alt+Q，在屏幕的字上像平时选文字那样拖过去，松手就复制好了；图片、视频、不让复制的网页都行（不要就不用理它：没打开时哪里都不会出现；打开后也能换成自己顺手的键，或只放在右键菜单里）
+- Text in screenshots: one click on Read text and the words in the picture are copied; open them to edit or take a part. It is Windows' own reader, so nothing leaves this PC
+  截图能认文字了：截完点一下「认文字」，图里的中英文就复制好了，点开还能改、能只挑一段；用 Windows 自带的，图片不会传上网
+- The island reminds you a few minutes before an event, and one click joins a Zoom, Google Meet or Teams meeting. Link Google or Outlook in the calendar's settings first
+  日程快开始时，灵动岛提前几分钟说一声；有 Zoom、Google Meet、Teams、腾讯会议链接的，点一下就进会议。先在日历里接上 Google 或 Outlook 日程
+- Saved phrases: keep an address, a phone number or replies you send often on the island and copy them with a click
+  常用文字：地址、电话、常回客人的话先存好，在灵动岛里点一下就复制
+- Glass keeps up: an auto-hiding Dock slides out already showing what is behind it now, never a flash of the earlier colour; it also follows at once when you switch windows or tabs
+  玻璃跟得更快：自动隐藏的 Dock 滑出来，第一眼就是后面现在的颜色，不会先露一下之前的；切换窗口、换标签页也马上跟着变
+- Bilingual lyrics everywhere: Lyrics anywhere and the second-screen lyrics now show the translation under the line being sung too (not on the taskbar, where there is no room)
+  双语歌词补齐了：随身歌词和副屏歌词也会在正在唱的那句下面显示中文翻译（放在任务栏里的随身歌词太矮，没有）
+- The second-screen lyrics have new controls: two bars in line, the times at their ends, plain signs; in Halo the light round the cover is the progress: drag along it, tap the cover to pause
+  副屏歌词的进度、按键和音量重新排过：两条线上下对齐，时间放在两端，图标没有底；光晕那款封面外的光就是进度，可以在圈上拖，点封面暂停
+- Lyrics out of time are easier to set right: double-tap the line being sung on the second screen too; if it isn't in sight, turn the wheel or swipe to it first. Left alone they go back to the song; the desktop lyrics do the same
+  歌词对不准更好修：副屏歌词也能双击正在唱的那句对准；那句不在眼前，先用滚轮或手指上下翻到它，不动几秒会自己回来，桌面歌词也一样
+- Every speaker and headphone keeps its own lyrics timing; a part the lyrics left out is heard and filled in with Listen along on
+  「歌词早晚」每个耳机、音箱各记各的，从蓝牙耳机换回音箱不用再调；歌词漏了一段没写的，打开「自动听歌」会听到并补上
+- The volume ball steps aside while a game or film is full screen, so a click at the edge no longer opens the sound panel; to keep it there, switch on Also in full screen
+  玩全屏游戏、看全屏视频时，音量球会自己收起来，不会再点到它弹出音量面板；想一直留着，设置里打开「全屏时也显示」
+- Hours of music no longer push memory use up as much: what lyrics and text leave behind is cleared every 10 minutes, and the window with all screenshots and Settings give their pictures back as soon as they close
+  放着音乐开几个小时，占用不会再涨那么多：歌词和文字留下的缓存每 10 分钟自动清一次；截图「看全部」和设置关掉后，图片马上放掉
+- What's new has buttons now: one click switches a new feature on or takes you to its setting; and under Windows notifications too there is a shortcut to turn off the banners in the corner
+  「更新了什么」里，新功能旁边有按钮：点一下就打开，或直接跳到它的设置；「Windows 通知也算」下面也能直接去关右下角的横幅
+
 ## 1.2.5 — 2026-12-21
 
 - The island tells you about system changes: brightness, Caps Lock, muting the mic, switching headphones or speakers, plugging the charger in or out each show as one slim line for a moment (Settings → Island → System changes; each can be turned off)
