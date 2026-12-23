@@ -2,6 +2,21 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.2.7 — 2026-12-23
+
+- Lyrics closer still: with Listen along on it now listens with the lyrics in hand for when each word is sung, where it wrote down what it heard and matched that. Measured on eight songs, clearly late or early words are nearly halved. Songs heard before are gone over once more when they play
+  歌词又准了一截：打开「自动听歌」后，会拿着歌词去听每个字是什么时候唱的，不再是自己听写再去配；在 8 首歌上量过，差得明显的字少了将近一半。以前听过的歌，下次放会重新对一遍
+- After a screenshot the island always shows the same row: the last five, the newest first. It used to come only for several taken within two minutes, was sometimes missed, or another message took its place
+  截图后灵动岛每次都跳出同一排：最近 5 张，最新的在最前面。以前要两分钟内连截几张才有，有时还会漏掉，或被别的通知顶走
+- Dragging files onto the island is easier: bring them near the top middle of the screen and it opens fully and waits. No need to touch the very edge, and it no longer closes just after opening. Over it, the file's card already floats where it will lie
+  拖文件进灵动岛顺手了：从文件夹或桌面拖到屏幕上方中间附近，灵动岛就先整个打开等着，不用再碰到最顶边，也不会刚打开又缩回去；拖到上面，它的卡片就先浮出来，旁边的让位，放手就在那里
+- Every speaker has its own volume: click the speaker icon in the volume ball, or open the music card's sound panel. One line per speaker, each with its own slider; click a name to change to it. To put the music on another speaker, open the last line
+  每个音响都能单独调音量：点音量球里的音响图标，或打开音乐卡片的声音面板，每个音响一行、各有一条音量；点名字就换到那个音响。想让音乐单独从别的音响出，点开最下面那一行
+- All the files on the island at once: hold Take all and drag them out together, or click it to copy them all and paste. Make a zip packs them into one file; the originals stay as they are. A folder dragged into a chat such as WhatsApp or a web page arrives there as a zip; in a folder window or on the desktop it stays a folder
+  灵动岛里的文件可以一次处理：按住「全部拖走」拖出去就是全部，点一下就全部复制，直接粘贴；点「压成 zip」就包成一个，原来的文件不动。文件夹拖到 WhatsApp 这类聊天或网页里，会自动变成 zip；拖到文件夹或桌面还是文件夹
+- Smoother: no more hitch every ten minutes, the desktop no longer waits while the frosted glass looks behind itself, Widgets in settings opens faster the first time, and memory that is done with goes back to Windows
+  更顺了：不再每 10 分钟顿一下，毛玻璃看背后的画面时整个桌面不会跟着停；设置里的「组件」第一次打开更快；用完的内存会还给 Windows
+
 ## 1.2.6 — 2026-12-22
 
 - Your switches change only when you change them: updates, older layouts, themes and backups leave them as they are. A switch that is new comes switched off after an update
