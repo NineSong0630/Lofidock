@@ -2,6 +2,41 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.2.8 — 2026-12-25
+
+### New · 新增
+
+- Place the island and floating lyrics anywhere
+  灵动岛和随身歌词可自定义位置
+- Search screenshots by the text in them, read on your PC
+  按图中文字搜索截图，识别在本机完成
+- Clipboard history keeps pictures, pins and search, now up to 100 items
+  剪贴板支持图片、固定和搜索，记录增至 100 条
+- Start work remembers window positions; Finish work closes them all
+  一键开工可记住窗口位置，并支持一键收工
+
+### Improved · 优化
+
+- The island avoids a taskbar at the top
+  灵动岛自动避开屏幕顶部的任务栏
+- More deletions and changes can be undone
+  更多删除和更换操作支持撤销
+- Shared themes adapt to other screen sizes and shapes
+  桌面主题自动适配不同屏幕尺寸和比例
+- Clearer setting names and shorter release notes
+  统一设置名称，精简更新日志
+- Reminders wait while the PC is locked or in full screen
+  锁屏或全屏时的日程提醒会延后显示
+- A row of screenshots appears only when you take several
+  连续截图才显示列表，单张只显示一张
+
+### Fixed · 修复
+
+- Lyric traces, and Rain window glass that did not follow the background
+  歌词残影，以及雨窗玻璃不跟随背景更新
+- Dock icons taking other apps' windows for their own
+  Dock 图标误认其他程序的窗口
+
 ## 1.2.7 — 2026-12-23
 
 - Lyrics closer still: with Listen along on it now listens with the lyrics in hand for when each word is sung, where it wrote down what it heard and matched that. Measured on eight songs, clearly late or early words are nearly halved. Songs heard before are gone over once more when they play
