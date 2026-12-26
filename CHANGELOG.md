@@ -2,6 +2,41 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.2.9 — 2026-12-26
+
+### New · 新增
+
+- Change lyrics: see every version and pick one with a click
+  更换歌词：列出全部版本，点击即可更换
+- Finished downloads on the island, wherever they are saved
+  灵动岛下载完成提醒，不论保存位置
+- Paste clipboard items with one click
+  剪贴板记录可点击后直接粘贴
+- Drop files on a program in the Dock to open them
+  文件拖到 Dock 的程序图标上即可打开
+- Middle-click a Dock icon for a new window
+  鼠标中键点击 Dock 图标打开新窗口
+- Rename mouse pointer sets
+  鼠标指针可重命名
+
+### Improved · 优化
+
+- Launchpad search lists your most used programs first
+  启动台搜索优先显示常用程序
+- Word-by-word lyrics for more songs
+  更多歌曲可匹配到逐字歌词
+- Smoother when the song changes and when settings open
+  切换歌曲和打开设置时更流畅
+
+### Fixed · 修复
+
+- The island took some screen-filling windows for full screen
+  窗口铺满屏幕时灵动岛误判为全屏
+- Korean songs shown with their Japanese version's lyrics
+  韩文歌曲误用日文版歌词
+- Touching the second-screen lyrics moved the mouse there
+  触摸副屏歌词时鼠标跳到副屏
+
 ## 1.2.8 — 2026-12-25
 
 ### New · 新增
