@@ -2,6 +2,35 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.3.0 — 2026-12-27
+
+### New · 新增
+
+- Folders and boxes open out of their Dock icon
+  文件夹和收纳格从 Dock 图标中展开
+- Click the LofiDock icon to put the settings away or bring them back
+  点击 LofiDock 图标可收起或展开设置窗口
+
+### Improved · 优化
+
+- Springy motion for buttons, switches and pages
+  按钮、开关和翻页采用弹性动画
+- A softer start, and settings reopen faster
+  启动画面更柔和，再次打开设置更快
+- Interface transparency is now on the General page
+  界面透明度移至常规页
+- Clearer settings icons, easier with keyboard and wheel
+  设置图标更清晰，键盘和滚轮操作更方便
+
+### Fixed · 修复
+
+- A short stall when the song changes
+  切换歌曲时短暂卡顿
+- Chrome in full screen was not recognised
+  Chrome 全屏时未被识别
+- The Dock showed up in the minimise animation
+  收起窗口的动画中出现 Dock
+
 ## 1.2.9 — 2026-12-26
 
 ### New · 新增
