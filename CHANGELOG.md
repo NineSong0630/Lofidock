@@ -2,6 +2,22 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.3.2 — 2026-12-29
+
+### Improved · 优化
+
+- Settings open faster
+  打开设置更快
+
+### Fixed · 修复
+
+- The Recycle Bin did not open or close
+  回收站无法打开或收起
+- Folder and document icons took another program's window for their own
+  文件夹和文档图标误认其他程序的窗口
+- A video added twice in a row was compressed twice
+  短时间内重复添加同一视频时重复压缩
+
 ## 1.3.1 — 2026-12-29
 
 ### Improved · 优化
