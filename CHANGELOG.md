@@ -2,6 +2,32 @@
 
 All versions are on the [Releases](https://github.com/NineSong0630/Lofidock/releases) page. LofiDock updates itself, so you don't need to download them by hand.
 
+## 1.3.1 — 2026-12-29
+
+### Improved · 优化
+
+- Settings give their memory back while they are put away
+  设置窗口收起后自动释放内存
+- Smoother the first time settings open
+  首次打开设置更流畅
+- The mouse pointer page uses less power
+  鼠标指针页占用更低
+- One switch for each kind of lyrics
+  精简重复的歌词开关
+
+### Fixed · 修复
+
+- Opening a right-click menu turned off settings such as the lock and lyrics
+  打开右键菜单时，锁定、歌词等设置被关闭
+- Stalls caused by high processor use
+  处理器占用过高引起的卡顿
+- Taking a screenshot was mistaken for full screen
+  截图时误判为全屏
+- The folder panel paused when clicked quickly
+  连续点击文件夹时面板停顿
+- Some widget previews were empty
+  部分组件的预览为空白
+
 ## 1.3.0 — 2026-12-27
 
 ### New · 新增
